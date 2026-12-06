@@ -1,0 +1,239 @@
+{
+  "_catatan": [
+    "Daftar film untuk data seed: judul yang tayang/akan tayang di bioskop Indonesia sekitar Desember 2026,",
+    "berdasarkan daftar rilis IDN Times (24 Nov 2026) dan CineTrack (6 Des 2026).",
+    "Sinopsis ditulis ulang secara ringkas. Durasi dan klasifikasi usia yang tidak dicantumkan sumber",
+    "adalah PERKIRAAN (estimated: true) — koreksi lewat panel admin atau file ini.",
+    "Status (Sedang/Segera tayang) dihitung otomatis dari releaseDate saat seed dijalankan.",
+    "Poster: isi posterUrl/backdropUrl dengan URL http(s), ATAU taruh file di frontend/public/posters/",
+    "bernama <slug>.jpg|.png|.webp (poster 2:3) dan <slug>-backdrop.jpg|.png|.webp (16:9);",
+    "seed akan otomatis memakainya sebagai /posters/<file>.",
+    "Poster/backdrop: URL gambar TMDB (image.tmdb.org) yang ditemukan lewat cinetrack.id dan themoviedb.org.",
+    "Film tanpa backdrop lebar memakai poster (dipotong 16:9) di tampilan lebar."
+  ],
+  "movies": [
+    {
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "synopsis": "Dua puluh empat tahun sebelum Katniss, Haymitch Abernathy muda terpilih mengikuti Quarter Quell kedua — Hunger Games dengan peserta dua kali lipat — dan harus bertahan dari arena yang dirancang Capitol.",
+      "durationMinutes": 150,
+      "ageRating": "13+",
+      "releaseDate": "2026-11-20",
+      "director": "Francis Lawrence",
+      "castMembers": "Joseph Zada, Whitney Peak, Elle Fanning, Ralph Fiennes",
+      "language": "Inggris",
+      "genres": [
+        "fiksi-ilmiah",
+        "aksi",
+        "petualangan"
+      ],
+      "estimated": true,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
+    },
+    {
+      "title": "Your Name. (Rilis Ulang 4K)",
+      "synopsis": "Rilis ulang versi remaster 4K untuk peringatan 10 tahun: dua remaja asing — gadis desa dan pemuda Tokyo — tiba-tiba bertukar tubuh saat tidur dan berusaha saling menemukan.",
+      "durationMinutes": 106,
+      "ageRating": "13+",
+      "releaseDate": "2026-12-02",
+      "director": "Makoto Shinkai",
+      "castMembers": "Ryunosuke Kamiki, Mone Kamishiraishi",
+      "language": "Jepang",
+      "genres": [
+        "animasi",
+        "romantis",
+        "drama"
+      ],
+      "estimated": false,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/vfJFJPepRKapMd5G2ro7klIRysq.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/mMtUybQ6hL24FXo0F3Z4j2KG7kZ.jpg"
+    },
+    {
+      "title": "Violent Night 2",
+      "synopsis": "Sinterklaas kehilangan kekuatan ajaibnya dan harus meminta bantuan di sebuah mal ketika malam Natal kembali berubah menjadi kekacauan penuh aksi.",
+      "durationMinutes": 110,
+      "ageRating": "21+",
+      "releaseDate": "2026-12-02",
+      "director": "Tommy Wirkola",
+      "castMembers": "David Harbour, Kristen Bell",
+      "language": "Inggris",
+      "genres": [
+        "aksi",
+        "komedi"
+      ],
+      "estimated": true,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg"
+    },
+    {
+      "title": "Ratu Petaka",
+      "synopsis": "Para kontestan sebuah ajang kecantikan mulai diteror kejadian ganjil setelah salah satu finalis menghilang secara misterius.",
+      "durationMinutes": 100,
+      "ageRating": "17+",
+      "releaseDate": "2026-12-03",
+      "director": null,
+      "castMembers": null,
+      "language": "Indonesia",
+      "genres": [
+        "horor"
+      ],
+      "estimated": true,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/kjun3G2yhA6JniSROeXPriPWWR9.jpg",
+      "backdropUrl": null
+    },
+    {
+      "title": "3726 MDPL",
+      "synopsis": "Rencana melamar kekasih di puncak Rinjani berubah rumit ketika cinta dari masa lalu ikut hadir dalam pendakian.",
+      "durationMinutes": 110,
+      "ageRating": "13+",
+      "releaseDate": "2026-12-03",
+      "director": null,
+      "castMembers": "Abun Sungkar, Callista Arum",
+      "language": "Indonesia",
+      "genres": [
+        "petualangan",
+        "romantis"
+      ],
+      "estimated": true,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/jIreaa4RpdfLvABR1yjLN5nCD6m.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/5Hi7bdFmHpUzBoE652Eq1URs7ht.jpg"
+    },
+    {
+      "title": "Hajatan Setan",
+      "synopsis": "Seorang putri yang pulang ke kampung halamannya menemukan rahasia kelam di balik sebuah pasar malam desa.",
+      "durationMinutes": 105,
+      "ageRating": "17+",
+      "releaseDate": "2026-12-03",
+      "director": null,
+      "castMembers": "Alika Jantinia, Karina Suwandi",
+      "language": "Indonesia",
+      "genres": [
+        "horor",
+        "drama"
+      ],
+      "estimated": true,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/dCVBqPxyV4eUsUEn1JsBxBebBBz.jpg",
+      "backdropUrl": null
+    },
+    {
+      "title": "Meja Tanpa Laci",
+      "synopsis": "Seorang polisi jujur memburu jaringan narkoba yang bersembunyi di balik distribusi bahan pangan.",
+      "durationMinutes": 112,
+      "ageRating": "17+",
+      "releaseDate": "2026-12-03",
+      "director": null,
+      "castMembers": "Daffa Wardhana",
+      "language": "Indonesia",
+      "genres": [
+        "kriminal",
+        "drama"
+      ],
+      "estimated": true,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/AceQXjiph95Ji73rO6GsH8PfnbK.jpg",
+      "backdropUrl": null
+    },
+    {
+      "title": "Yang Datang dan Yang Pergi",
+      "synopsis": "Penginapan milik keluarga seorang perempuan menjadi tempat terbukanya kembali luka dan pengkhianatan lama.",
+      "durationMinutes": 118,
+      "ageRating": "13+",
+      "releaseDate": "2026-12-03",
+      "director": null,
+      "castMembers": "Dian Sastrowardoyo, Roy Sungkono",
+      "language": "Indonesia",
+      "genres": [
+        "drama",
+        "keluarga"
+      ],
+      "estimated": true,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/5ibn4YQ0Y8LDM5WpoWIKb7IvAQa.jpg",
+      "backdropUrl": null
+    },
+    {
+      "title": "Desember Jani",
+      "synopsis": "Seorang remaja berusaha membawa pulang kakaknya di tengah keluarga yang retak dan sebuah rahasia yang lama disimpan.",
+      "durationMinutes": 105,
+      "ageRating": "13+",
+      "releaseDate": "2026-12-10",
+      "director": null,
+      "castMembers": "Chempa Puteri, Hyori Mika, Sigi Wimala, Tutie Kirana",
+      "language": "Indonesia",
+      "genres": [
+        "drama",
+        "keluarga"
+      ],
+      "estimated": true,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/gsDYurbNLdUzqnsjTA9gRR3fl5P.jpg",
+      "backdropUrl": null
+    },
+    {
+      "title": "Pok Ame Ame",
+      "synopsis": "Sekelompok pengunjung vila tanpa sengaja memanggil arwah seorang gadis terkutuk lewat sebuah lagu anak-anak.",
+      "durationMinutes": 95,
+      "ageRating": "17+",
+      "releaseDate": "2026-12-10",
+      "director": null,
+      "castMembers": "Sharon Sahertian, Abe Moore",
+      "language": "Indonesia",
+      "genres": [
+        "horor"
+      ],
+      "estimated": true,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/un7cFzfieXNwSk2ZV04o0w24HHR.jpg",
+      "backdropUrl": null
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "synopsis": "Para pahlawan dari berbagai semesta harus bersatu menghadapi ancaman yang dapat mengakhiri seluruh multiverse.",
+      "durationMinutes": 165,
+      "ageRating": "13+",
+      "releaseDate": "2026-12-16",
+      "director": "Anthony Russo, Joe Russo",
+      "castMembers": "Robert Downey Jr.",
+      "language": "Inggris",
+      "genres": [
+        "aksi",
+        "fiksi-ilmiah",
+        "petualangan"
+      ],
+      "estimated": true,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg"
+    },
+    {
+      "title": "Dune: Part Three",
+      "synopsis": "Paul Atreides kini berkuasa sebagai kaisar, namun harus menghadapi akibat dari perang suci dan konspirasi yang mengintai takhtanya.",
+      "durationMinutes": 160,
+      "ageRating": "13+",
+      "releaseDate": "2026-12-16",
+      "director": "Denis Villeneuve",
+      "castMembers": "Timothée Chalamet, Zendaya",
+      "language": "Inggris",
+      "genres": [
+        "fiksi-ilmiah",
+        "petualangan",
+        "drama"
+      ],
+      "estimated": true,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/gknAq4pAuToh1Aq5CJfVkGQkExT.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg"
+    },
+    {
+      "title": "Filosofi Teras",
+      "synopsis": "Sepeninggal ayahnya, seorang perempuan harus menanggung utang keluarga dan belajar menyikapi hal-hal yang tak bisa ia kendalikan.",
+      "durationMinutes": 115,
+      "ageRating": "13+",
+      "releaseDate": "2026-12-24",
+      "director": null,
+      "castMembers": "Sherina Munaf, Kiki Narendra, Rangga Nattra, Zee Asadel",
+      "language": "Indonesia",
+      "genres": [
+        "drama",
+        "keluarga"
+      ],
+      "estimated": true,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/mKBIwr6I4BP8vye3pklxwKBWu4J.jpg",
+      "backdropUrl": null
+    }
+  ]
+}

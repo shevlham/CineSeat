@@ -1,0 +1,8 @@
+# Konteks build image "web" adalah root repo; jangan ikut kirim folder besar.
+**/node_modules
+**/dist
+backend/target
+load-tests/results
+.git
+.env
+**/.env

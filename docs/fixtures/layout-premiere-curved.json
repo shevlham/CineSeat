@@ -1,0 +1,16 @@
+{
+  "rows": 6,
+  "columns": 10,
+  "seatSpacingX": 1.5,
+  "rowSpacing": 2.2,
+  "rowRise": 0.45,
+  "firstRowDistance": 7.0,
+  "aisles": [{ "afterColumn": 5, "width": 1.5 }],
+  "curvatureRadius": 18,
+  "screenPosition": { "x": 0, "y": 4, "z": -13 },
+  "screenWidth": 14,
+  "screenHeight": 6,
+  "rowCategories": [{ "rows": ["A", "B", "C", "D", "E", "F"], "category": "VIP" }],
+  "disabledSeats": [],
+  "categoryPricing": { "REGULAR": 1.0, "PREMIUM": 1.0, "VIP": 1.0 }
+}

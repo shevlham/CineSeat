@@ -1,0 +1,2082 @@
+[
+  {
+    "rowLabel": "A",
+    "seatNumber": 1,
+    "label": "A1",
+    "category": "REGULAR",
+    "position": {
+      "x": -9.925,
+      "y": 0.0,
+      "z": -7.5
+    },
+    "rotationY": 2.15062,
+    "isActive": false
+  },
+  {
+    "rowLabel": "A",
+    "seatNumber": 2,
+    "label": "A2",
+    "category": "REGULAR",
+    "position": {
+      "x": -8.775,
+      "y": 0.0,
+      "z": -7.5
+    },
+    "rotationY": 2.20835,
+    "isActive": true
+  },
+  {
+    "rowLabel": "A",
+    "seatNumber": 3,
+    "label": "A3",
+    "category": "REGULAR",
+    "position": {
+      "x": -7.625,
+      "y": 0.0,
+      "z": -7.5
+    },
+    "rotationY": 2.27672,
+    "isActive": true
+  },
+  {
+    "rowLabel": "A",
+    "seatNumber": 4,
+    "label": "A4",
+    "category": "REGULAR",
+    "position": {
+      "x": -6.475,
+      "y": 0.0,
+      "z": -7.5
+    },
+    "rotationY": 2.35812,
+    "isActive": true
+  },
+  {
+    "rowLabel": "A",
+    "seatNumber": 5,
+    "label": "A5",
+    "category": "REGULAR",
+    "position": {
+      "x": -4.025,
+      "y": 0.0,
+      "z": -7.5
+    },
+    "rotationY": 2.58715,
+    "isActive": true
+  },
+  {
+    "rowLabel": "A",
+    "seatNumber": 6,
+    "label": "A6",
+    "category": "REGULAR",
+    "position": {
+      "x": -2.875,
+      "y": 0.0,
+      "z": -7.5
+    },
+    "rotationY": 2.72515,
+    "isActive": true
+  },
+  {
+    "rowLabel": "A",
+    "seatNumber": 7,
+    "label": "A7",
+    "category": "REGULAR",
+    "position": {
+      "x": -1.725,
+      "y": 0.0,
+      "z": -7.5
+    },
+    "rotationY": 2.88219,
+    "isActive": true
+  },
+  {
+    "rowLabel": "A",
+    "seatNumber": 8,
+    "label": "A8",
+    "category": "REGULAR",
+    "position": {
+      "x": -0.575,
+      "y": 0.0,
+      "z": -7.5
+    },
+    "rotationY": 3.05336,
+    "isActive": true
+  },
+  {
+    "rowLabel": "A",
+    "seatNumber": 9,
+    "label": "A9",
+    "category": "REGULAR",
+    "position": {
+      "x": 0.575,
+      "y": 0.0,
+      "z": -7.5
+    },
+    "rotationY": -3.05336,
+    "isActive": true
+  },
+  {
+    "rowLabel": "A",
+    "seatNumber": 10,
+    "label": "A10",
+    "category": "REGULAR",
+    "position": {
+      "x": 1.725,
+      "y": 0.0,
+      "z": -7.5
+    },
+    "rotationY": -2.88219,
+    "isActive": true
+  },
+  {
+    "rowLabel": "A",
+    "seatNumber": 11,
+    "label": "A11",
+    "category": "REGULAR",
+    "position": {
+      "x": 2.875,
+      "y": 0.0,
+      "z": -7.5
+    },
+    "rotationY": -2.72515,
+    "isActive": true
+  },
+  {
+    "rowLabel": "A",
+    "seatNumber": 12,
+    "label": "A12",
+    "category": "REGULAR",
+    "position": {
+      "x": 4.025,
+      "y": 0.0,
+      "z": -7.5
+    },
+    "rotationY": -2.58715,
+    "isActive": true
+  },
+  {
+    "rowLabel": "A",
+    "seatNumber": 13,
+    "label": "A13",
+    "category": "REGULAR",
+    "position": {
+      "x": 6.475,
+      "y": 0.0,
+      "z": -7.5
+    },
+    "rotationY": -2.35812,
+    "isActive": true
+  },
+  {
+    "rowLabel": "A",
+    "seatNumber": 14,
+    "label": "A14",
+    "category": "REGULAR",
+    "position": {
+      "x": 7.625,
+      "y": 0.0,
+      "z": -7.5
+    },
+    "rotationY": -2.27672,
+    "isActive": true
+  },
+  {
+    "rowLabel": "A",
+    "seatNumber": 15,
+    "label": "A15",
+    "category": "REGULAR",
+    "position": {
+      "x": 8.775,
+      "y": 0.0,
+      "z": -7.5
+    },
+    "rotationY": -2.20835,
+    "isActive": true
+  },
+  {
+    "rowLabel": "A",
+    "seatNumber": 16,
+    "label": "A16",
+    "category": "REGULAR",
+    "position": {
+      "x": 9.925,
+      "y": 0.0,
+      "z": -7.5
+    },
+    "rotationY": -2.15062,
+    "isActive": false
+  },
+  {
+    "rowLabel": "B",
+    "seatNumber": 1,
+    "label": "B1",
+    "category": "REGULAR",
+    "position": {
+      "x": -9.925,
+      "y": 0.4,
+      "z": -5.8
+    },
+    "rotationY": 2.26131,
+    "isActive": true
+  },
+  {
+    "rowLabel": "B",
+    "seatNumber": 2,
+    "label": "B2",
+    "category": "REGULAR",
+    "position": {
+      "x": -8.775,
+      "y": 0.4,
+      "z": -5.8
+    },
+    "rotationY": 2.32233,
+    "isActive": true
+  },
+  {
+    "rowLabel": "B",
+    "seatNumber": 3,
+    "label": "B3",
+    "category": "REGULAR",
+    "position": {
+      "x": -7.625,
+      "y": 0.4,
+      "z": -5.8
+    },
+    "rotationY": 2.39251,
+    "isActive": true
+  },
+  {
+    "rowLabel": "B",
+    "seatNumber": 4,
+    "label": "B4",
+    "category": "REGULAR",
+    "position": {
+      "x": -6.475,
+      "y": 0.4,
+      "z": -5.8
+    },
+    "rotationY": 2.4732,
+    "isActive": true
+  },
+  {
+    "rowLabel": "B",
+    "seatNumber": 5,
+    "label": "B5",
+    "category": "REGULAR",
+    "position": {
+      "x": -4.025,
+      "y": 0.4,
+      "z": -5.8
+    },
+    "rotationY": 2.68529,
+    "isActive": true
+  },
+  {
+    "rowLabel": "B",
+    "seatNumber": 6,
+    "label": "B6",
+    "category": "REGULAR",
+    "position": {
+      "x": -2.875,
+      "y": 0.4,
+      "z": -5.8
+    },
+    "rotationY": 2.80437,
+    "isActive": true
+  },
+  {
+    "rowLabel": "B",
+    "seatNumber": 7,
+    "label": "B7",
+    "category": "REGULAR",
+    "position": {
+      "x": -1.725,
+      "y": 0.4,
+      "z": -5.8
+    },
+    "rotationY": 2.93425,
+    "isActive": true
+  },
+  {
+    "rowLabel": "B",
+    "seatNumber": 8,
+    "label": "B8",
+    "category": "REGULAR",
+    "position": {
+      "x": -0.575,
+      "y": 0.4,
+      "z": -5.8
+    },
+    "rotationY": 3.07159,
+    "isActive": true
+  },
+  {
+    "rowLabel": "B",
+    "seatNumber": 9,
+    "label": "B9",
+    "category": "REGULAR",
+    "position": {
+      "x": 0.575,
+      "y": 0.4,
+      "z": -5.8
+    },
+    "rotationY": -3.07159,
+    "isActive": true
+  },
+  {
+    "rowLabel": "B",
+    "seatNumber": 10,
+    "label": "B10",
+    "category": "REGULAR",
+    "position": {
+      "x": 1.725,
+      "y": 0.4,
+      "z": -5.8
+    },
+    "rotationY": -2.93425,
+    "isActive": true
+  },
+  {
+    "rowLabel": "B",
+    "seatNumber": 11,
+    "label": "B11",
+    "category": "REGULAR",
+    "position": {
+      "x": 2.875,
+      "y": 0.4,
+      "z": -5.8
+    },
+    "rotationY": -2.80437,
+    "isActive": true
+  },
+  {
+    "rowLabel": "B",
+    "seatNumber": 12,
+    "label": "B12",
+    "category": "REGULAR",
+    "position": {
+      "x": 4.025,
+      "y": 0.4,
+      "z": -5.8
+    },
+    "rotationY": -2.68529,
+    "isActive": true
+  },
+  {
+    "rowLabel": "B",
+    "seatNumber": 13,
+    "label": "B13",
+    "category": "REGULAR",
+    "position": {
+      "x": 6.475,
+      "y": 0.4,
+      "z": -5.8
+    },
+    "rotationY": -2.4732,
+    "isActive": true
+  },
+  {
+    "rowLabel": "B",
+    "seatNumber": 14,
+    "label": "B14",
+    "category": "REGULAR",
+    "position": {
+      "x": 7.625,
+      "y": 0.4,
+      "z": -5.8
+    },
+    "rotationY": -2.39251,
+    "isActive": true
+  },
+  {
+    "rowLabel": "B",
+    "seatNumber": 15,
+    "label": "B15",
+    "category": "REGULAR",
+    "position": {
+      "x": 8.775,
+      "y": 0.4,
+      "z": -5.8
+    },
+    "rotationY": -2.32233,
+    "isActive": true
+  },
+  {
+    "rowLabel": "B",
+    "seatNumber": 16,
+    "label": "B16",
+    "category": "REGULAR",
+    "position": {
+      "x": 9.925,
+      "y": 0.4,
+      "z": -5.8
+    },
+    "rotationY": -2.26131,
+    "isActive": true
+  },
+  {
+    "rowLabel": "C",
+    "seatNumber": 1,
+    "label": "C1",
+    "category": "REGULAR",
+    "position": {
+      "x": -9.925,
+      "y": 0.8,
+      "z": -4.1
+    },
+    "rotationY": 2.35493,
+    "isActive": true
+  },
+  {
+    "rowLabel": "C",
+    "seatNumber": 2,
+    "label": "C2",
+    "category": "REGULAR",
+    "position": {
+      "x": -8.775,
+      "y": 0.8,
+      "z": -4.1
+    },
+    "rotationY": 2.41636,
+    "isActive": true
+  },
+  {
+    "rowLabel": "C",
+    "seatNumber": 3,
+    "label": "C3",
+    "category": "REGULAR",
+    "position": {
+      "x": -7.625,
+      "y": 0.8,
+      "z": -4.1
+    },
+    "rotationY": 2.48529,
+    "isActive": true
+  },
+  {
+    "rowLabel": "C",
+    "seatNumber": 4,
+    "label": "C4",
+    "category": "REGULAR",
+    "position": {
+      "x": -6.475,
+      "y": 0.8,
+      "z": -4.1
+    },
+    "rotationY": 2.56238,
+    "isActive": true
+  },
+  {
+    "rowLabel": "C",
+    "seatNumber": 5,
+    "label": "C5",
+    "category": "REGULAR",
+    "position": {
+      "x": -4.025,
+      "y": 0.8,
+      "z": -4.1
+    },
+    "rotationY": 2.75544,
+    "isActive": true
+  },
+  {
+    "rowLabel": "C",
+    "seatNumber": 6,
+    "label": "C6",
+    "category": "REGULAR",
+    "position": {
+      "x": -2.875,
+      "y": 0.8,
+      "z": -4.1
+    },
+    "rotationY": 2.85896,
+    "isActive": true
+  },
+  {
+    "rowLabel": "C",
+    "seatNumber": 7,
+    "label": "C7",
+    "category": "REGULAR",
+    "position": {
+      "x": -1.725,
+      "y": 0.8,
+      "z": -4.1
+    },
+    "rotationY": 2.96908,
+    "isActive": true
+  },
+  {
+    "rowLabel": "C",
+    "seatNumber": 8,
+    "label": "C8",
+    "category": "REGULAR",
+    "position": {
+      "x": -0.575,
+      "y": 0.8,
+      "z": -4.1
+    },
+    "rotationY": 3.08358,
+    "isActive": true
+  },
+  {
+    "rowLabel": "C",
+    "seatNumber": 9,
+    "label": "C9",
+    "category": "REGULAR",
+    "position": {
+      "x": 0.575,
+      "y": 0.8,
+      "z": -4.1
+    },
+    "rotationY": -3.08358,
+    "isActive": true
+  },
+  {
+    "rowLabel": "C",
+    "seatNumber": 10,
+    "label": "C10",
+    "category": "REGULAR",
+    "position": {
+      "x": 1.725,
+      "y": 0.8,
+      "z": -4.1
+    },
+    "rotationY": -2.96908,
+    "isActive": true
+  },
+  {
+    "rowLabel": "C",
+    "seatNumber": 11,
+    "label": "C11",
+    "category": "REGULAR",
+    "position": {
+      "x": 2.875,
+      "y": 0.8,
+      "z": -4.1
+    },
+    "rotationY": -2.85896,
+    "isActive": true
+  },
+  {
+    "rowLabel": "C",
+    "seatNumber": 12,
+    "label": "C12",
+    "category": "REGULAR",
+    "position": {
+      "x": 4.025,
+      "y": 0.8,
+      "z": -4.1
+    },
+    "rotationY": -2.75544,
+    "isActive": true
+  },
+  {
+    "rowLabel": "C",
+    "seatNumber": 13,
+    "label": "C13",
+    "category": "REGULAR",
+    "position": {
+      "x": 6.475,
+      "y": 0.8,
+      "z": -4.1
+    },
+    "rotationY": -2.56238,
+    "isActive": true
+  },
+  {
+    "rowLabel": "C",
+    "seatNumber": 14,
+    "label": "C14",
+    "category": "REGULAR",
+    "position": {
+      "x": 7.625,
+      "y": 0.8,
+      "z": -4.1
+    },
+    "rotationY": -2.48529,
+    "isActive": true
+  },
+  {
+    "rowLabel": "C",
+    "seatNumber": 15,
+    "label": "C15",
+    "category": "REGULAR",
+    "position": {
+      "x": 8.775,
+      "y": 0.8,
+      "z": -4.1
+    },
+    "rotationY": -2.41636,
+    "isActive": true
+  },
+  {
+    "rowLabel": "C",
+    "seatNumber": 16,
+    "label": "C16",
+    "category": "REGULAR",
+    "position": {
+      "x": 9.925,
+      "y": 0.8,
+      "z": -4.1
+    },
+    "rotationY": -2.35493,
+    "isActive": true
+  },
+  {
+    "rowLabel": "D",
+    "seatNumber": 1,
+    "label": "D1",
+    "category": "REGULAR",
+    "position": {
+      "x": -9.925,
+      "y": 1.2,
+      "z": -2.4
+    },
+    "rotationY": 2.43385,
+    "isActive": true
+  },
+  {
+    "rowLabel": "D",
+    "seatNumber": 2,
+    "label": "D2",
+    "category": "REGULAR",
+    "position": {
+      "x": -8.775,
+      "y": 1.2,
+      "z": -2.4
+    },
+    "rotationY": 2.49397,
+    "isActive": true
+  },
+  {
+    "rowLabel": "D",
+    "seatNumber": 3,
+    "label": "D3",
+    "category": "REGULAR",
+    "position": {
+      "x": -7.625,
+      "y": 1.2,
+      "z": -2.4
+    },
+    "rotationY": 2.56008,
+    "isActive": true
+  },
+  {
+    "rowLabel": "D",
+    "seatNumber": 4,
+    "label": "D4",
+    "category": "REGULAR",
+    "position": {
+      "x": -6.475,
+      "y": 1.2,
+      "z": -2.4
+    },
+    "rotationY": 2.63248,
+    "isActive": true
+  },
+  {
+    "rowLabel": "D",
+    "seatNumber": 5,
+    "label": "D5",
+    "category": "REGULAR",
+    "position": {
+      "x": -4.025,
+      "y": 1.2,
+      "z": -2.4
+    },
+    "rotationY": 2.80761,
+    "isActive": true
+  },
+  {
+    "rowLabel": "D",
+    "seatNumber": 6,
+    "label": "D6",
+    "category": "REGULAR",
+    "position": {
+      "x": -2.875,
+      "y": 1.2,
+      "z": -2.4
+    },
+    "rotationY": 2.89864,
+    "isActive": true
+  },
+  {
+    "rowLabel": "D",
+    "seatNumber": 7,
+    "label": "D7",
+    "category": "REGULAR",
+    "position": {
+      "x": -1.725,
+      "y": 1.2,
+      "z": -2.4
+    },
+    "rotationY": 2.99397,
+    "isActive": true
+  },
+  {
+    "rowLabel": "D",
+    "seatNumber": 8,
+    "label": "D8",
+    "category": "REGULAR",
+    "position": {
+      "x": -0.575,
+      "y": 1.2,
+      "z": -2.4
+    },
+    "rotationY": 3.09206,
+    "isActive": true
+  },
+  {
+    "rowLabel": "D",
+    "seatNumber": 9,
+    "label": "D9",
+    "category": "REGULAR",
+    "position": {
+      "x": 0.575,
+      "y": 1.2,
+      "z": -2.4
+    },
+    "rotationY": -3.09206,
+    "isActive": true
+  },
+  {
+    "rowLabel": "D",
+    "seatNumber": 10,
+    "label": "D10",
+    "category": "REGULAR",
+    "position": {
+      "x": 1.725,
+      "y": 1.2,
+      "z": -2.4
+    },
+    "rotationY": -2.99397,
+    "isActive": true
+  },
+  {
+    "rowLabel": "D",
+    "seatNumber": 11,
+    "label": "D11",
+    "category": "REGULAR",
+    "position": {
+      "x": 2.875,
+      "y": 1.2,
+      "z": -2.4
+    },
+    "rotationY": -2.89864,
+    "isActive": true
+  },
+  {
+    "rowLabel": "D",
+    "seatNumber": 12,
+    "label": "D12",
+    "category": "REGULAR",
+    "position": {
+      "x": 4.025,
+      "y": 1.2,
+      "z": -2.4
+    },
+    "rotationY": -2.80761,
+    "isActive": true
+  },
+  {
+    "rowLabel": "D",
+    "seatNumber": 13,
+    "label": "D13",
+    "category": "REGULAR",
+    "position": {
+      "x": 6.475,
+      "y": 1.2,
+      "z": -2.4
+    },
+    "rotationY": -2.63248,
+    "isActive": true
+  },
+  {
+    "rowLabel": "D",
+    "seatNumber": 14,
+    "label": "D14",
+    "category": "REGULAR",
+    "position": {
+      "x": 7.625,
+      "y": 1.2,
+      "z": -2.4
+    },
+    "rotationY": -2.56008,
+    "isActive": true
+  },
+  {
+    "rowLabel": "D",
+    "seatNumber": 15,
+    "label": "D15",
+    "category": "REGULAR",
+    "position": {
+      "x": 8.775,
+      "y": 1.2,
+      "z": -2.4
+    },
+    "rotationY": -2.49397,
+    "isActive": true
+  },
+  {
+    "rowLabel": "D",
+    "seatNumber": 16,
+    "label": "D16",
+    "category": "REGULAR",
+    "position": {
+      "x": 9.925,
+      "y": 1.2,
+      "z": -2.4
+    },
+    "rotationY": -2.43385,
+    "isActive": true
+  },
+  {
+    "rowLabel": "E",
+    "seatNumber": 1,
+    "label": "E1",
+    "category": "REGULAR",
+    "position": {
+      "x": -9.925,
+      "y": 1.6,
+      "z": -0.7
+    },
+    "rotationY": 2.5005,
+    "isActive": true
+  },
+  {
+    "rowLabel": "E",
+    "seatNumber": 2,
+    "label": "E2",
+    "category": "REGULAR",
+    "position": {
+      "x": -8.775,
+      "y": 1.6,
+      "z": -0.7
+    },
+    "rotationY": 2.55838,
+    "isActive": true
+  },
+  {
+    "rowLabel": "E",
+    "seatNumber": 3,
+    "label": "E3",
+    "category": "REGULAR",
+    "position": {
+      "x": -7.625,
+      "y": 1.6,
+      "z": -0.7
+    },
+    "rotationY": 2.62103,
+    "isActive": true
+  },
+  {
+    "rowLabel": "E",
+    "seatNumber": 4,
+    "label": "E4",
+    "category": "REGULAR",
+    "position": {
+      "x": -6.475,
+      "y": 1.6,
+      "z": -0.7
+    },
+    "rotationY": 2.68853,
+    "isActive": true
+  },
+  {
+    "rowLabel": "E",
+    "seatNumber": 5,
+    "label": "E5",
+    "category": "REGULAR",
+    "position": {
+      "x": -4.025,
+      "y": 1.6,
+      "z": -0.7
+    },
+    "rotationY": 2.84772,
+    "isActive": true
+  },
+  {
+    "rowLabel": "E",
+    "seatNumber": 6,
+    "label": "E6",
+    "category": "REGULAR",
+    "position": {
+      "x": -2.875,
+      "y": 1.6,
+      "z": -0.7
+    },
+    "rotationY": 2.9287,
+    "isActive": true
+  },
+  {
+    "rowLabel": "E",
+    "seatNumber": 7,
+    "label": "E7",
+    "category": "REGULAR",
+    "position": {
+      "x": -1.725,
+      "y": 1.6,
+      "z": -0.7
+    },
+    "rotationY": 3.01261,
+    "isActive": true
+  },
+  {
+    "rowLabel": "E",
+    "seatNumber": 8,
+    "label": "E8",
+    "category": "REGULAR",
+    "position": {
+      "x": -0.575,
+      "y": 1.6,
+      "z": -0.7
+    },
+    "rotationY": 3.09839,
+    "isActive": true
+  },
+  {
+    "rowLabel": "E",
+    "seatNumber": 9,
+    "label": "E9",
+    "category": "REGULAR",
+    "position": {
+      "x": 0.575,
+      "y": 1.6,
+      "z": -0.7
+    },
+    "rotationY": -3.09839,
+    "isActive": true
+  },
+  {
+    "rowLabel": "E",
+    "seatNumber": 10,
+    "label": "E10",
+    "category": "REGULAR",
+    "position": {
+      "x": 1.725,
+      "y": 1.6,
+      "z": -0.7
+    },
+    "rotationY": -3.01261,
+    "isActive": true
+  },
+  {
+    "rowLabel": "E",
+    "seatNumber": 11,
+    "label": "E11",
+    "category": "REGULAR",
+    "position": {
+      "x": 2.875,
+      "y": 1.6,
+      "z": -0.7
+    },
+    "rotationY": -2.9287,
+    "isActive": true
+  },
+  {
+    "rowLabel": "E",
+    "seatNumber": 12,
+    "label": "E12",
+    "category": "REGULAR",
+    "position": {
+      "x": 4.025,
+      "y": 1.6,
+      "z": -0.7
+    },
+    "rotationY": -2.84772,
+    "isActive": true
+  },
+  {
+    "rowLabel": "E",
+    "seatNumber": 13,
+    "label": "E13",
+    "category": "REGULAR",
+    "position": {
+      "x": 6.475,
+      "y": 1.6,
+      "z": -0.7
+    },
+    "rotationY": -2.68853,
+    "isActive": true
+  },
+  {
+    "rowLabel": "E",
+    "seatNumber": 14,
+    "label": "E14",
+    "category": "REGULAR",
+    "position": {
+      "x": 7.625,
+      "y": 1.6,
+      "z": -0.7
+    },
+    "rotationY": -2.62103,
+    "isActive": true
+  },
+  {
+    "rowLabel": "E",
+    "seatNumber": 15,
+    "label": "E15",
+    "category": "REGULAR",
+    "position": {
+      "x": 8.775,
+      "y": 1.6,
+      "z": -0.7
+    },
+    "rotationY": -2.55838,
+    "isActive": true
+  },
+  {
+    "rowLabel": "E",
+    "seatNumber": 16,
+    "label": "E16",
+    "category": "REGULAR",
+    "position": {
+      "x": 9.925,
+      "y": 1.6,
+      "z": -0.7
+    },
+    "rotationY": -2.5005,
+    "isActive": true
+  },
+  {
+    "rowLabel": "F",
+    "seatNumber": 1,
+    "label": "F1",
+    "category": "REGULAR",
+    "position": {
+      "x": -9.925,
+      "y": 2.0,
+      "z": 1.0
+    },
+    "rotationY": 2.55706,
+    "isActive": true
+  },
+  {
+    "rowLabel": "F",
+    "seatNumber": 2,
+    "label": "F2",
+    "category": "REGULAR",
+    "position": {
+      "x": -8.775,
+      "y": 2.0,
+      "z": 1.0
+    },
+    "rotationY": 2.61228,
+    "isActive": true
+  },
+  {
+    "rowLabel": "F",
+    "seatNumber": 3,
+    "label": "F3",
+    "category": "REGULAR",
+    "position": {
+      "x": -7.625,
+      "y": 2.0,
+      "z": 1.0
+    },
+    "rotationY": 2.6713,
+    "isActive": true
+  },
+  {
+    "rowLabel": "F",
+    "seatNumber": 4,
+    "label": "F4",
+    "category": "REGULAR",
+    "position": {
+      "x": -6.475,
+      "y": 2.0,
+      "z": 1.0
+    },
+    "rotationY": 2.73409,
+    "isActive": true
+  },
+  {
+    "rowLabel": "F",
+    "seatNumber": 5,
+    "label": "F5",
+    "category": "REGULAR",
+    "position": {
+      "x": -4.025,
+      "y": 2.0,
+      "z": 1.0
+    },
+    "rotationY": 2.87943,
+    "isActive": true
+  },
+  {
+    "rowLabel": "F",
+    "seatNumber": 6,
+    "label": "F6",
+    "category": "REGULAR",
+    "position": {
+      "x": -2.875,
+      "y": 2.0,
+      "z": 1.0
+    },
+    "rotationY": 2.95222,
+    "isActive": true
+  },
+  {
+    "rowLabel": "F",
+    "seatNumber": 7,
+    "label": "F7",
+    "category": "REGULAR",
+    "position": {
+      "x": -1.725,
+      "y": 2.0,
+      "z": 1.0
+    },
+    "rotationY": 3.0271,
+    "isActive": true
+  },
+  {
+    "rowLabel": "F",
+    "seatNumber": 8,
+    "label": "F8",
+    "category": "REGULAR",
+    "position": {
+      "x": -0.575,
+      "y": 2.0,
+      "z": 1.0
+    },
+    "rotationY": 3.10328,
+    "isActive": true
+  },
+  {
+    "rowLabel": "F",
+    "seatNumber": 9,
+    "label": "F9",
+    "category": "REGULAR",
+    "position": {
+      "x": 0.575,
+      "y": 2.0,
+      "z": 1.0
+    },
+    "rotationY": -3.10328,
+    "isActive": true
+  },
+  {
+    "rowLabel": "F",
+    "seatNumber": 10,
+    "label": "F10",
+    "category": "REGULAR",
+    "position": {
+      "x": 1.725,
+      "y": 2.0,
+      "z": 1.0
+    },
+    "rotationY": -3.0271,
+    "isActive": true
+  },
+  {
+    "rowLabel": "F",
+    "seatNumber": 11,
+    "label": "F11",
+    "category": "REGULAR",
+    "position": {
+      "x": 2.875,
+      "y": 2.0,
+      "z": 1.0
+    },
+    "rotationY": -2.95222,
+    "isActive": true
+  },
+  {
+    "rowLabel": "F",
+    "seatNumber": 12,
+    "label": "F12",
+    "category": "REGULAR",
+    "position": {
+      "x": 4.025,
+      "y": 2.0,
+      "z": 1.0
+    },
+    "rotationY": -2.87943,
+    "isActive": true
+  },
+  {
+    "rowLabel": "F",
+    "seatNumber": 13,
+    "label": "F13",
+    "category": "REGULAR",
+    "position": {
+      "x": 6.475,
+      "y": 2.0,
+      "z": 1.0
+    },
+    "rotationY": -2.73409,
+    "isActive": true
+  },
+  {
+    "rowLabel": "F",
+    "seatNumber": 14,
+    "label": "F14",
+    "category": "REGULAR",
+    "position": {
+      "x": 7.625,
+      "y": 2.0,
+      "z": 1.0
+    },
+    "rotationY": -2.6713,
+    "isActive": true
+  },
+  {
+    "rowLabel": "F",
+    "seatNumber": 15,
+    "label": "F15",
+    "category": "REGULAR",
+    "position": {
+      "x": 8.775,
+      "y": 2.0,
+      "z": 1.0
+    },
+    "rotationY": -2.61228,
+    "isActive": true
+  },
+  {
+    "rowLabel": "F",
+    "seatNumber": 16,
+    "label": "F16",
+    "category": "REGULAR",
+    "position": {
+      "x": 9.925,
+      "y": 2.0,
+      "z": 1.0
+    },
+    "rotationY": -2.55706,
+    "isActive": true
+  },
+  {
+    "rowLabel": "G",
+    "seatNumber": 1,
+    "label": "G1",
+    "category": "REGULAR",
+    "position": {
+      "x": -9.925,
+      "y": 2.4,
+      "z": 2.7
+    },
+    "rotationY": 2.60537,
+    "isActive": true
+  },
+  {
+    "rowLabel": "G",
+    "seatNumber": 2,
+    "label": "G2",
+    "category": "REGULAR",
+    "position": {
+      "x": -8.775,
+      "y": 2.4,
+      "z": 2.7
+    },
+    "rotationY": 2.65779,
+    "isActive": true
+  },
+  {
+    "rowLabel": "G",
+    "seatNumber": 3,
+    "label": "G3",
+    "category": "REGULAR",
+    "position": {
+      "x": -7.625,
+      "y": 2.4,
+      "z": 2.7
+    },
+    "rotationY": 2.71327,
+    "isActive": true
+  },
+  {
+    "rowLabel": "G",
+    "seatNumber": 4,
+    "label": "G4",
+    "category": "REGULAR",
+    "position": {
+      "x": -6.475,
+      "y": 2.4,
+      "z": 2.7
+    },
+    "rotationY": 2.77171,
+    "isActive": true
+  },
+  {
+    "rowLabel": "G",
+    "seatNumber": 5,
+    "label": "G5",
+    "category": "REGULAR",
+    "position": {
+      "x": -4.025,
+      "y": 2.4,
+      "z": 2.7
+    },
+    "rotationY": 2.90509,
+    "isActive": true
+  },
+  {
+    "rowLabel": "G",
+    "seatNumber": 6,
+    "label": "G6",
+    "category": "REGULAR",
+    "position": {
+      "x": -2.875,
+      "y": 2.4,
+      "z": 2.7
+    },
+    "rotationY": 2.97111,
+    "isActive": true
+  },
+  {
+    "rowLabel": "G",
+    "seatNumber": 7,
+    "label": "G7",
+    "category": "REGULAR",
+    "position": {
+      "x": -1.725,
+      "y": 2.4,
+      "z": 2.7
+    },
+    "rotationY": 3.03866,
+    "isActive": true
+  },
+  {
+    "rowLabel": "G",
+    "seatNumber": 8,
+    "label": "G8",
+    "category": "REGULAR",
+    "position": {
+      "x": -0.575,
+      "y": 2.4,
+      "z": 2.7
+    },
+    "rotationY": 3.10718,
+    "isActive": true
+  },
+  {
+    "rowLabel": "G",
+    "seatNumber": 9,
+    "label": "G9",
+    "category": "REGULAR",
+    "position": {
+      "x": 0.575,
+      "y": 2.4,
+      "z": 2.7
+    },
+    "rotationY": -3.10718,
+    "isActive": true
+  },
+  {
+    "rowLabel": "G",
+    "seatNumber": 10,
+    "label": "G10",
+    "category": "REGULAR",
+    "position": {
+      "x": 1.725,
+      "y": 2.4,
+      "z": 2.7
+    },
+    "rotationY": -3.03866,
+    "isActive": true
+  },
+  {
+    "rowLabel": "G",
+    "seatNumber": 11,
+    "label": "G11",
+    "category": "REGULAR",
+    "position": {
+      "x": 2.875,
+      "y": 2.4,
+      "z": 2.7
+    },
+    "rotationY": -2.97111,
+    "isActive": true
+  },
+  {
+    "rowLabel": "G",
+    "seatNumber": 12,
+    "label": "G12",
+    "category": "REGULAR",
+    "position": {
+      "x": 4.025,
+      "y": 2.4,
+      "z": 2.7
+    },
+    "rotationY": -2.90509,
+    "isActive": true
+  },
+  {
+    "rowLabel": "G",
+    "seatNumber": 13,
+    "label": "G13",
+    "category": "REGULAR",
+    "position": {
+      "x": 6.475,
+      "y": 2.4,
+      "z": 2.7
+    },
+    "rotationY": -2.77171,
+    "isActive": true
+  },
+  {
+    "rowLabel": "G",
+    "seatNumber": 14,
+    "label": "G14",
+    "category": "REGULAR",
+    "position": {
+      "x": 7.625,
+      "y": 2.4,
+      "z": 2.7
+    },
+    "rotationY": -2.71327,
+    "isActive": true
+  },
+  {
+    "rowLabel": "G",
+    "seatNumber": 15,
+    "label": "G15",
+    "category": "REGULAR",
+    "position": {
+      "x": 8.775,
+      "y": 2.4,
+      "z": 2.7
+    },
+    "rotationY": -2.65779,
+    "isActive": true
+  },
+  {
+    "rowLabel": "G",
+    "seatNumber": 16,
+    "label": "G16",
+    "category": "REGULAR",
+    "position": {
+      "x": 9.925,
+      "y": 2.4,
+      "z": 2.7
+    },
+    "rotationY": -2.60537,
+    "isActive": true
+  },
+  {
+    "rowLabel": "H",
+    "seatNumber": 1,
+    "label": "H1",
+    "category": "PREMIUM",
+    "position": {
+      "x": -9.925,
+      "y": 2.8,
+      "z": 4.4
+    },
+    "rotationY": 2.64692,
+    "isActive": true
+  },
+  {
+    "rowLabel": "H",
+    "seatNumber": 2,
+    "label": "H2",
+    "category": "PREMIUM",
+    "position": {
+      "x": -8.775,
+      "y": 2.8,
+      "z": 4.4
+    },
+    "rotationY": 2.69659,
+    "isActive": true
+  },
+  {
+    "rowLabel": "H",
+    "seatNumber": 3,
+    "label": "H3",
+    "category": "PREMIUM",
+    "position": {
+      "x": -7.625,
+      "y": 2.8,
+      "z": 4.4
+    },
+    "rotationY": 2.74873,
+    "isActive": true
+  },
+  {
+    "rowLabel": "H",
+    "seatNumber": 4,
+    "label": "H4",
+    "category": "PREMIUM",
+    "position": {
+      "x": -6.475,
+      "y": 2.8,
+      "z": 4.4
+    },
+    "rotationY": 2.80322,
+    "isActive": true
+  },
+  {
+    "rowLabel": "H",
+    "seatNumber": 5,
+    "label": "H5",
+    "category": "PREMIUM",
+    "position": {
+      "x": -4.025,
+      "y": 2.8,
+      "z": 4.4
+    },
+    "rotationY": 2.92623,
+    "isActive": true
+  },
+  {
+    "rowLabel": "H",
+    "seatNumber": 6,
+    "label": "H6",
+    "category": "PREMIUM",
+    "position": {
+      "x": -2.875,
+      "y": 2.8,
+      "z": 4.4
+    },
+    "rotationY": 2.9866,
+    "isActive": true
+  },
+  {
+    "rowLabel": "H",
+    "seatNumber": 7,
+    "label": "H7",
+    "category": "PREMIUM",
+    "position": {
+      "x": -1.725,
+      "y": 2.8,
+      "z": 4.4
+    },
+    "rotationY": 3.04812,
+    "isActive": true
+  },
+  {
+    "rowLabel": "H",
+    "seatNumber": 8,
+    "label": "H8",
+    "category": "PREMIUM",
+    "position": {
+      "x": -0.575,
+      "y": 2.8,
+      "z": 4.4
+    },
+    "rotationY": 3.11035,
+    "isActive": true
+  },
+  {
+    "rowLabel": "H",
+    "seatNumber": 9,
+    "label": "H9",
+    "category": "PREMIUM",
+    "position": {
+      "x": 0.575,
+      "y": 2.8,
+      "z": 4.4
+    },
+    "rotationY": -3.11035,
+    "isActive": true
+  },
+  {
+    "rowLabel": "H",
+    "seatNumber": 10,
+    "label": "H10",
+    "category": "PREMIUM",
+    "position": {
+      "x": 1.725,
+      "y": 2.8,
+      "z": 4.4
+    },
+    "rotationY": -3.04812,
+    "isActive": true
+  },
+  {
+    "rowLabel": "H",
+    "seatNumber": 11,
+    "label": "H11",
+    "category": "PREMIUM",
+    "position": {
+      "x": 2.875,
+      "y": 2.8,
+      "z": 4.4
+    },
+    "rotationY": -2.9866,
+    "isActive": true
+  },
+  {
+    "rowLabel": "H",
+    "seatNumber": 12,
+    "label": "H12",
+    "category": "PREMIUM",
+    "position": {
+      "x": 4.025,
+      "y": 2.8,
+      "z": 4.4
+    },
+    "rotationY": -2.92623,
+    "isActive": true
+  },
+  {
+    "rowLabel": "H",
+    "seatNumber": 13,
+    "label": "H13",
+    "category": "PREMIUM",
+    "position": {
+      "x": 6.475,
+      "y": 2.8,
+      "z": 4.4
+    },
+    "rotationY": -2.80322,
+    "isActive": true
+  },
+  {
+    "rowLabel": "H",
+    "seatNumber": 14,
+    "label": "H14",
+    "category": "PREMIUM",
+    "position": {
+      "x": 7.625,
+      "y": 2.8,
+      "z": 4.4
+    },
+    "rotationY": -2.74873,
+    "isActive": true
+  },
+  {
+    "rowLabel": "H",
+    "seatNumber": 15,
+    "label": "H15",
+    "category": "PREMIUM",
+    "position": {
+      "x": 8.775,
+      "y": 2.8,
+      "z": 4.4
+    },
+    "rotationY": -2.69659,
+    "isActive": true
+  },
+  {
+    "rowLabel": "H",
+    "seatNumber": 16,
+    "label": "H16",
+    "category": "PREMIUM",
+    "position": {
+      "x": 9.925,
+      "y": 2.8,
+      "z": 4.4
+    },
+    "rotationY": -2.64692,
+    "isActive": true
+  },
+  {
+    "rowLabel": "I",
+    "seatNumber": 1,
+    "label": "I1",
+    "category": "PREMIUM",
+    "position": {
+      "x": -9.925,
+      "y": 3.2,
+      "z": 6.1
+    },
+    "rotationY": 2.68293,
+    "isActive": true
+  },
+  {
+    "rowLabel": "I",
+    "seatNumber": 2,
+    "label": "I2",
+    "category": "PREMIUM",
+    "position": {
+      "x": -8.775,
+      "y": 3.2,
+      "z": 6.1
+    },
+    "rotationY": 2.72997,
+    "isActive": true
+  },
+  {
+    "rowLabel": "I",
+    "seatNumber": 3,
+    "label": "I3",
+    "category": "PREMIUM",
+    "position": {
+      "x": -7.625,
+      "y": 3.2,
+      "z": 6.1
+    },
+    "rotationY": 2.77901,
+    "isActive": true
+  },
+  {
+    "rowLabel": "I",
+    "seatNumber": 4,
+    "label": "I4",
+    "category": "PREMIUM",
+    "position": {
+      "x": -6.475,
+      "y": 3.2,
+      "z": 6.1
+    },
+    "rotationY": 2.82995,
+    "isActive": true
+  },
+  {
+    "rowLabel": "I",
+    "seatNumber": 5,
+    "label": "I5",
+    "category": "PREMIUM",
+    "position": {
+      "x": -4.025,
+      "y": 3.2,
+      "z": 6.1
+    },
+    "rotationY": 2.94396,
+    "isActive": true
+  },
+  {
+    "rowLabel": "I",
+    "seatNumber": 6,
+    "label": "I6",
+    "category": "PREMIUM",
+    "position": {
+      "x": -2.875,
+      "y": 3.2,
+      "z": 6.1
+    },
+    "rotationY": 2.99952,
+    "isActive": true
+  },
+  {
+    "rowLabel": "I",
+    "seatNumber": 7,
+    "label": "I7",
+    "category": "PREMIUM",
+    "position": {
+      "x": -1.725,
+      "y": 3.2,
+      "z": 6.1
+    },
+    "rotationY": 3.05598,
+    "isActive": true
+  },
+  {
+    "rowLabel": "I",
+    "seatNumber": 8,
+    "label": "I8",
+    "category": "PREMIUM",
+    "position": {
+      "x": -0.575,
+      "y": 3.2,
+      "z": 6.1
+    },
+    "rotationY": 3.11299,
+    "isActive": true
+  },
+  {
+    "rowLabel": "I",
+    "seatNumber": 9,
+    "label": "I9",
+    "category": "PREMIUM",
+    "position": {
+      "x": 0.575,
+      "y": 3.2,
+      "z": 6.1
+    },
+    "rotationY": -3.11299,
+    "isActive": true
+  },
+  {
+    "rowLabel": "I",
+    "seatNumber": 10,
+    "label": "I10",
+    "category": "PREMIUM",
+    "position": {
+      "x": 1.725,
+      "y": 3.2,
+      "z": 6.1
+    },
+    "rotationY": -3.05598,
+    "isActive": true
+  },
+  {
+    "rowLabel": "I",
+    "seatNumber": 11,
+    "label": "I11",
+    "category": "PREMIUM",
+    "position": {
+      "x": 2.875,
+      "y": 3.2,
+      "z": 6.1
+    },
+    "rotationY": -2.99952,
+    "isActive": true
+  },
+  {
+    "rowLabel": "I",
+    "seatNumber": 12,
+    "label": "I12",
+    "category": "PREMIUM",
+    "position": {
+      "x": 4.025,
+      "y": 3.2,
+      "z": 6.1
+    },
+    "rotationY": -2.94396,
+    "isActive": true
+  },
+  {
+    "rowLabel": "I",
+    "seatNumber": 13,
+    "label": "I13",
+    "category": "PREMIUM",
+    "position": {
+      "x": 6.475,
+      "y": 3.2,
+      "z": 6.1
+    },
+    "rotationY": -2.82995,
+    "isActive": true
+  },
+  {
+    "rowLabel": "I",
+    "seatNumber": 14,
+    "label": "I14",
+    "category": "PREMIUM",
+    "position": {
+      "x": 7.625,
+      "y": 3.2,
+      "z": 6.1
+    },
+    "rotationY": -2.77901,
+    "isActive": true
+  },
+  {
+    "rowLabel": "I",
+    "seatNumber": 15,
+    "label": "I15",
+    "category": "PREMIUM",
+    "position": {
+      "x": 8.775,
+      "y": 3.2,
+      "z": 6.1
+    },
+    "rotationY": -2.72997,
+    "isActive": true
+  },
+  {
+    "rowLabel": "I",
+    "seatNumber": 16,
+    "label": "I16",
+    "category": "PREMIUM",
+    "position": {
+      "x": 9.925,
+      "y": 3.2,
+      "z": 6.1
+    },
+    "rotationY": -2.68293,
+    "isActive": true
+  },
+  {
+    "rowLabel": "J",
+    "seatNumber": 1,
+    "label": "J1",
+    "category": "PREMIUM",
+    "position": {
+      "x": -9.925,
+      "y": 3.6,
+      "z": 7.8
+    },
+    "rotationY": 2.71436,
+    "isActive": true
+  },
+  {
+    "rowLabel": "J",
+    "seatNumber": 2,
+    "label": "J2",
+    "category": "PREMIUM",
+    "position": {
+      "x": -8.775,
+      "y": 3.6,
+      "z": 7.8
+    },
+    "rotationY": 2.75891,
+    "isActive": true
+  },
+  {
+    "rowLabel": "J",
+    "seatNumber": 3,
+    "label": "J3",
+    "category": "PREMIUM",
+    "position": {
+      "x": -7.625,
+      "y": 3.6,
+      "z": 7.8
+    },
+    "rotationY": 2.80512,
+    "isActive": true
+  },
+  {
+    "rowLabel": "J",
+    "seatNumber": 4,
+    "label": "J4",
+    "category": "PREMIUM",
+    "position": {
+      "x": -6.475,
+      "y": 3.6,
+      "z": 7.8
+    },
+    "rotationY": 2.85287,
+    "isActive": true
+  },
+  {
+    "rowLabel": "J",
+    "seatNumber": 5,
+    "label": "J5",
+    "category": "PREMIUM",
+    "position": {
+      "x": -4.025,
+      "y": 3.6,
+      "z": 7.8
+    },
+    "rotationY": 2.95902,
+    "isActive": true
+  },
+  {
+    "rowLabel": "J",
+    "seatNumber": 6,
+    "label": "J6",
+    "category": "PREMIUM",
+    "position": {
+      "x": -2.875,
+      "y": 3.6,
+      "z": 7.8
+    },
+    "rotationY": 3.01047,
+    "isActive": true
+  },
+  {
+    "rowLabel": "J",
+    "seatNumber": 7,
+    "label": "J7",
+    "category": "PREMIUM",
+    "position": {
+      "x": -1.725,
+      "y": 3.6,
+      "z": 7.8
+    },
+    "rotationY": 3.06263,
+    "isActive": true
+  },
+  {
+    "rowLabel": "J",
+    "seatNumber": 8,
+    "label": "J8",
+    "category": "PREMIUM",
+    "position": {
+      "x": -0.575,
+      "y": 3.6,
+      "z": 7.8
+    },
+    "rotationY": 3.11522,
+    "isActive": true
+  },
+  {
+    "rowLabel": "J",
+    "seatNumber": 9,
+    "label": "J9",
+    "category": "PREMIUM",
+    "position": {
+      "x": 0.575,
+      "y": 3.6,
+      "z": 7.8
+    },
+    "rotationY": -3.11522,
+    "isActive": true
+  },
+  {
+    "rowLabel": "J",
+    "seatNumber": 10,
+    "label": "J10",
+    "category": "PREMIUM",
+    "position": {
+      "x": 1.725,
+      "y": 3.6,
+      "z": 7.8
+    },
+    "rotationY": -3.06263,
+    "isActive": true
+  },
+  {
+    "rowLabel": "J",
+    "seatNumber": 11,
+    "label": "J11",
+    "category": "PREMIUM",
+    "position": {
+      "x": 2.875,
+      "y": 3.6,
+      "z": 7.8
+    },
+    "rotationY": -3.01047,
+    "isActive": true
+  },
+  {
+    "rowLabel": "J",
+    "seatNumber": 12,
+    "label": "J12",
+    "category": "PREMIUM",
+    "position": {
+      "x": 4.025,
+      "y": 3.6,
+      "z": 7.8
+    },
+    "rotationY": -2.95902,
+    "isActive": true
+  },
+  {
+    "rowLabel": "J",
+    "seatNumber": 13,
+    "label": "J13",
+    "category": "PREMIUM",
+    "position": {
+      "x": 6.475,
+      "y": 3.6,
+      "z": 7.8
+    },
+    "rotationY": -2.85287,
+    "isActive": true
+  },
+  {
+    "rowLabel": "J",
+    "seatNumber": 14,
+    "label": "J14",
+    "category": "PREMIUM",
+    "position": {
+      "x": 7.625,
+      "y": 3.6,
+      "z": 7.8
+    },
+    "rotationY": -2.80512,
+    "isActive": true
+  },
+  {
+    "rowLabel": "J",
+    "seatNumber": 15,
+    "label": "J15",
+    "category": "PREMIUM",
+    "position": {
+      "x": 8.775,
+      "y": 3.6,
+      "z": 7.8
+    },
+    "rotationY": -2.75891,
+    "isActive": true
+  },
+  {
+    "rowLabel": "J",
+    "seatNumber": 16,
+    "label": "J16",
+    "category": "PREMIUM",
+    "position": {
+      "x": 9.925,
+      "y": 3.6,
+      "z": 7.8
+    },
+    "rotationY": -2.71436,
+    "isActive": true
+  }
+]

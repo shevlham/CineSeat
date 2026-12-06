@@ -1,0 +1,83 @@
+name: cineseat
+
+# Menjalankan seluruh CineSeat hanya dengan Docker:
+#   docker compose up -d --build      -> buka http://localhost:8080
+# Tanpa file .env pun jalan (memakai secret default KHUSUS DEVELOPMENT di bawah).
+# Untuk deploy sungguhan, WAJIB isi JWT_SECRET dan QR_SECRET sendiri di .env.
+
+x-api-env: &api-env
+  DATABASE_URL: mysql://cineseat:${MYSQL_PASSWORD:-cineseat}@mysql:3306/cineseat
+  RUST_LOG: info,tower_http=info,sqlx=warn
+
+services:
+  mysql:
+    image: mysql:8.0
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_0900_ai_ci
+      - --default-time-zone=+00:00
+      - --transaction-isolation=READ-COMMITTED
+    environment:
+      MYSQL_DATABASE: cineseat
+      MYSQL_USER: cineseat
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-cineseat}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-rootpass}
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-u", "root", "-p${MYSQL_ROOT_PASSWORD:-rootpass}"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+
+  # Sekali jalan: migrasi + isi data demo HANYA jika database masih kosong.
+  # Reset data demo:  docker compose run --rm seed seed --reset
+  seed:
+    image: cineseat/api:latest
+    build: ./backend
+    command: ["seed", "--if-empty"]
+    environment:
+      <<: *api-env
+    depends_on:
+      mysql:
+        condition: service_healthy
+    restart: "no"
+
+  # Dua instance API identik dan stateless; tambah lagi dengan
+  #   docker compose up -d --scale api=4
+  api:
+    image: cineseat/api:latest
+    build: ./backend
+    environment:
+      <<: *api-env
+      APP_BIND_ADDR: 0.0.0.0:8080
+      RUN_MIGRATIONS: "true"
+      # Default di bawah HANYA untuk development/demo lokal.
+      JWT_SECRET: ${JWT_SECRET:-dev-only-jwt-secret-change-me-0123456789abcdef}
+      QR_SECRET: ${QR_SECRET:-dev-only-qr-secret-change-me-0123456789abcdef}
+      # Bisa diperpendek untuk load test kedaluwarsa, mis. BOOKING_HOLD_TTL_SECONDS=20.
+      BOOKING_HOLD_TTL_SECONDS: ${BOOKING_HOLD_TTL_SECONDS:-300}
+      DB_MAX_CONNECTIONS: ${DB_MAX_CONNECTIONS:-20}
+      CORS_ORIGINS: http://localhost:5173,http://localhost:8080
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+    depends_on:
+      seed:
+        condition: service_completed_successfully
+    deploy:
+      replicas: 2
+
+  # Frontend (hasil build) + load balancer round-robin ke semua replika `api`.
+  web:
+    image: cineseat/web:latest
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    ports:
+      - "8080:80"
+    depends_on:
+      - api
+
+volumes:
+  mysql-data:

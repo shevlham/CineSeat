@@ -1,0 +1,74 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Bebas Neue', 'Inter', ui-sans-serif, sans-serif;
+
+  /* Permukaan gelap ala layanan streaming */
+  --color-ink-950: #0a0a0a;
+  --color-ink-900: #141414;
+  --color-ink-850: #181818;
+  --color-ink-800: #202020;
+  --color-ink-700: #2b2b2b;
+  --color-ink-600: #404040;
+  --color-mist-200: #f2f2f2;
+  --color-mist-300: #e5e5e5;
+  --color-mist-400: #b3b3b3;
+  --color-mist-500: #808080;
+
+  /* Aksen merah sinema CineSeat */
+  --color-brand-400: #f0475a;
+  --color-brand-500: #dc2640;
+  --color-brand-600: #b81d33;
+  --color-gold-400: #f5c451;
+
+  /* Status kursi (dipakai bersama oleh grid 2D dan scene 3D) */
+  --color-seat-available: #22c55e;
+  --color-seat-selected: #3b82f6;
+  --color-seat-reserved: #f59e0b;
+  --color-seat-occupied: #ef4444;
+  --color-seat-unavailable: #4b5563;
+
+  --animate-fade-in: fade-in 0.35s ease-out both;
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ink-900 font-sans text-mist-300 antialiased;
+}
+
+:focus-visible {
+  @apply outline-2 outline-offset-2 outline-mist-200;
+}
+
+/* Baris carousel horizontal tanpa scrollbar terlihat */
+.scrollbar-none {
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
