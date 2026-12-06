@@ -46,6 +46,8 @@ async fn health_reports_database_down_without_mysql() {
         .unwrap();
     assert_eq!(res.status(), StatusCode::OK);
     assert!(res.headers().contains_key("x-request-id"));
+    // Respons API tidak boleh di-cache oleh CDN/proxy (mis. rewrite Vercel).
+    assert_eq!(res.headers()["cache-control"], "no-store");
     let body = json(res).await;
     assert_eq!(body["data"]["status"], "ok");
     assert_eq!(body["data"]["database"], "down");

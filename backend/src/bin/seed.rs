@@ -63,9 +63,29 @@ async fn main() -> Result<()> {
     }
     db::run_migrations(&pool).await?;
 
+    // Beberapa VM bisa menjalankan seed bersamaan (mis. VM Scale Set yang baru dibuat).
+    // Kunci bernama MySQL memastikan hanya satu yang mengisi data; yang lain menunggu, lalu
+    // `--if-empty` melihat data sudah ada. Kunci lepas otomatis saat koneksi ditutup.
+    let mut lock_conn = pool.acquire().await?;
+    let locked: Option<i64> = sqlx::query_scalar("SELECT GET_LOCK('cineseat_seed', 300)")
+        .fetch_one(&mut *lock_conn)
+        .await?;
+    if locked != Some(1) {
+        bail!("another seed is still running (lock wait timed out)");
+    }
+    let result = seed_locked(&pool, reset, if_empty, days).await;
+    let _ = sqlx::query("SELECT RELEASE_LOCK('cineseat_seed')")
+        .execute(&mut *lock_conn)
+        .await;
+    drop(lock_conn);
+    pool.close().await;
+    result
+}
+
+async fn seed_locked(pool: &sqlx::MySqlPool, reset: bool, if_empty: bool, days: u32) -> Result<()> {
     if if_empty && !reset {
         let users: i64 = sqlx::query_scalar("SELECT COUNT(*) FROM users")
-            .fetch_one(&pool)
+            .fetch_one(pool)
             .await?;
         if users > 0 {
             println!("database already has data ({users} users); seed skipped");
@@ -74,7 +94,7 @@ async fn main() -> Result<()> {
     }
 
     if reset {
-        seed::reset(&pool).await?;
+        seed::reset(pool).await?;
         println!("all application data removed");
     }
 
@@ -87,7 +107,7 @@ async fn main() -> Result<()> {
         now: chrono::Utc::now(),
         poster_dir: poster_dir(),
     };
-    let s = seed::run(&pool, &opts).await?;
+    let s = seed::run(pool, &opts).await?;
 
     println!(
         "seeded: {} users, {} genres, {} movies, {} cinemas, {} auditoriums, {} seats, {} showtimes ({} days)",
@@ -97,7 +117,6 @@ async fn main() -> Result<()> {
         "admin login: {} (password: SEED_ADMIN_PASSWORD)",
         opts.admin_email
     );
-    pool.close().await;
     Ok(())
 }
 

@@ -6,3 +6,7 @@ load-tests/results
 .git
 .env
 **/.env
+deploy/azure/cloud-init.yaml
+deploy/azure/rahasia.txt
+deploy/azure/cloud-init.b64.txt
+deploy/azure/vmss_key*

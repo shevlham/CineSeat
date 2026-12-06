@@ -1,0 +1,348 @@
+{
+    "metrics": {
+        "http_req_sending": {
+            "min": 0,
+            "med": 0,
+            "max": 0.5222,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.0020162162162162163
+        },
+        "data_received": {
+            "count": 266612,
+            "rate": 159513.20627336125
+        },
+        "vus": {
+            "value": 0,
+            "min": 0,
+            "max": 0
+        },
+        "http_req_waiting": {
+            "max": 47.0961,
+            "p(90)": 12.3184,
+            "p(95)": 14.116079999999998,
+            "avg": 10.865827413127406,
+            "min": 7.9371,
+            "med": 10.5071
+        },
+        "http_req_tls_handshaking": {
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "checks": {
+            "passes": 204,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "health_by_instance": {
+            "count": 200,
+            "rate": 119.65943488917323
+        },
+        "http_req_duration": {
+            "p(95)": 14.3238,
+            "avg": 11.28817644787644,
+            "min": 7.9797,
+            "med": 10.654,
+            "max": 55.8113,
+            "p(90)": 12.4129
+        },
+        "http_req_connecting": {
+            "p(90)": 10.51704,
+            "p(95)": 10.9156,
+            "avg": 9.19194555984556,
+            "min": 7.1185,
+            "med": 8.9364,
+            "max": 12.168
+        },
+        "http_req_receiving": {
+            "max": 39.4966,
+            "p(90)": 0.8118400000000003,
+            "p(95)": 0.89145,
+            "avg": 0.4203328185328185,
+            "min": 0,
+            "med": 0
+        },
+        "iterations": {
+            "count": 200,
+            "rate": 119.65943488917323
+        },
+        "http_req_blocked": {
+            "med": 8.9364,
+            "max": 20.8821,
+            "p(90)": 10.578380000000003,
+            "p(95)": 10.922039999999999,
+            "avg": 9.23812007722008,
+            "min": 7.1185
+        },
+        "iteration_duration": {
+            "p(95)": 23.195,
+            "avg": 20.357821499999996,
+            "min": 16.712,
+            "med": 20.453850000000003,
+            "max": 26.1293,
+            "p(90)": 22.12108
+        },
+        "http_reqs": {
+            "count": 259,
+            "rate": 154.95896818147932
+        },
+        "http_req_duration{expected_response:true}": {
+            "med": 10.654,
+            "max": 55.8113,
+            "p(90)": 12.4129,
+            "p(95)": 14.3238,
+            "avg": 11.28817644787644,
+            "min": 7.9797
+        },
+        "data_sent": {
+            "count": 37366,
+            "rate": 22355.972220344236
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 259,
+            "thresholds": {
+                "rate==0": false
+            },
+            "value": 0
+        },
+        "vus_max": {
+            "value": 10,
+            "min": 10,
+            "max": 10
+        }
+    },
+    "setup_data": {
+        "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI1Iiwicm9sZSI6IkNVU1RPTUVSIiwiaWF0IjoxNzk2NTgyOTU3LCJleHAiOjE3OTY1ODY1NTd9.n6SHWK6qxE72y0thJ_LVWSddIm9urGgx0J3moxlBP80",
+        "target": {
+            "seatIds": [
+                670,
+                671,
+                672,
+                673,
+                674,
+                675,
+                676,
+                677,
+                678,
+                679,
+                680,
+                681,
+                682,
+                683,
+                685,
+                686,
+                687,
+                688,
+                689,
+                690,
+                691,
+                692,
+                693,
+                694,
+                695,
+                696,
+                697,
+                698,
+                699,
+                700,
+                701,
+                702,
+                703,
+                704,
+                705,
+                706,
+                707,
+                708,
+                709,
+                710,
+                711,
+                712,
+                713,
+                714,
+                715,
+                716,
+                717,
+                718,
+                719,
+                720,
+                721,
+                722,
+                723,
+                724,
+                725,
+                726,
+                727,
+                728,
+                729,
+                730,
+                731,
+                732,
+                733,
+                734,
+                735,
+                736,
+                737,
+                738,
+                739,
+                740,
+                741,
+                742,
+                743,
+                744,
+                745,
+                746,
+                747,
+                748,
+                749,
+                750,
+                751,
+                752,
+                753,
+                754,
+                755,
+                756,
+                757,
+                758,
+                759,
+                760,
+                761,
+                762,
+                763,
+                764,
+                765,
+                766,
+                767,
+                768,
+                769,
+                770,
+                771,
+                772,
+                773,
+                774,
+                775,
+                776,
+                777,
+                778,
+                779,
+                780,
+                781,
+                782,
+                783,
+                784,
+                785,
+                786,
+                787,
+                788,
+                789,
+                790,
+                791,
+                792,
+                793,
+                794,
+                795,
+                796,
+                797,
+                798,
+                799,
+                800,
+                801,
+                802,
+                803,
+                804,
+                805,
+                806,
+                807,
+                808,
+                809,
+                810,
+                811,
+                812,
+                813,
+                814,
+                815,
+                816,
+                817,
+                818,
+                819,
+                820,
+                821,
+                822,
+                823,
+                824,
+                825,
+                826,
+                827,
+                828
+            ],
+            "showtimeId": 25
+        }
+    },
+    "root_group": {
+        "checks": {
+            "health ok + db up": {
+                "fails": 0,
+                "name": "health ok + db up",
+                "path": "::health ok + db up",
+                "id": "f69dbbb8034faa7c2b0c13ccfed8663f",
+                "passes": 200
+            }
+        },
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "setup": {
+                "name": "setup",
+                "path": "::setup",
+                "id": "5c0f8025f7e0b6654089e5b00e950f1a",
+                "groups": {},
+                "checks": {
+                    "showtimes listed": {
+                        "name": "showtimes listed",
+                        "path": "::setup::showtimes listed",
+                        "id": "0d8754e4387e147bdfbb2361a2d06408",
+                        "passes": 1,
+                        "fails": 0
+                    }
+                }
+            },
+            "teardown": {
+                "name": "teardown",
+                "path": "::teardown",
+                "id": "a8a9942382e8ffe2e56ef29e664b8229",
+                "groups": {},
+                "checks": {
+                    "requests spread over >= 2 instances": {
+                        "passes": 1,
+                        "fails": 0,
+                        "name": "requests spread over >= 2 instances",
+                        "path": "::teardown::requests spread over >= 2 instances",
+                        "id": "fd45ae14b40d218a050cd13ae8d7615f"
+                    },
+                    "every instance sees the same HELD booking": {
+                        "name": "every instance sees the same HELD booking",
+                        "path": "::teardown::every instance sees the same HELD booking",
+                        "id": "6845567c42f0a2156188ed9e23b7ffbc",
+                        "passes": 1,
+                        "fails": 0
+                    },
+                    "cancel via another instance ok": {
+                        "name": "cancel via another instance ok",
+                        "path": "::teardown::cancel via another instance ok",
+                        "id": "230652e3444597d27e6774f28c8e50b6",
+                        "passes": 1,
+                        "fails": 0
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,236 +1,166 @@
 {
-    "root_group": {
-        "checks": {},
-        "name": "",
-        "path": "",
-        "id": "d41d8cd98f00b204e9800998ecf8427e",
-        "groups": {
-            "katalog": {
-                "id": "53c0af664df3d4a91b53eaa487cca07e",
-                "groups": {},
-                "checks": {
-                    "movies 200": {
-                        "fails": 0,
-                        "name": "movies 200",
-                        "path": "::katalog::movies 200",
-                        "id": "6a300f3a7965398919ebc16a05eaf2b7",
-                        "passes": 3021
-                    },
-                    "movie detail 200": {
-                        "name": "movie detail 200",
-                        "path": "::katalog::movie detail 200",
-                        "id": "92ab60582f4ce3022e575787777ed379",
-                        "passes": 3021,
-                        "fails": 0
-                    }
-                },
-                "name": "katalog",
-                "path": "::katalog"
-            },
-            "jadwal": {
-                "path": "::jadwal",
-                "id": "efa9628ffe87f29182c44a44dc557fe5",
-                "groups": {},
-                "checks": {
-                    "showtimes 200": {
-                        "name": "showtimes 200",
-                        "path": "::jadwal::showtimes 200",
-                        "id": "8ac2e470b372aa9c06fce3c42da58723",
-                        "passes": 3021,
-                        "fails": 0
-                    }
-                },
-                "name": "jadwal"
-            },
-            "peta kursi": {
-                "name": "peta kursi",
-                "path": "::peta kursi",
-                "id": "c554c15e2642c3a1d75f11fc7afac9e1",
-                "groups": {},
-                "checks": {
-                    "seat map 200": {
-                        "name": "seat map 200",
-                        "path": "::peta kursi::seat map 200",
-                        "id": "bd606a019922aac8bfceab6776223caf",
-                        "passes": 3021,
-                        "fails": 0
-                    }
-                }
-            }
-        }
-    },
     "metrics": {
-        "http_req_duration{endpoint:showtimes}": {
-            "max": 10.8646,
-            "p(90)": 5.3596,
-            "p(95)": 5.7099,
-            "avg": 4.300898245614026,
-            "min": 2.0562,
-            "med": 4.2062,
-            "thresholds": {
-                "p(95)<500": false
-            }
+        "http_req_waiting": {
+            "med": 2.0907,
+            "max": 12.1046,
+            "p(90)": 3.03366,
+            "p(95)": 3.2784199999999997,
+            "avg": 2.1069583037116635,
+            "min": 0
         },
         "http_req_failed": {
             "passes": 0,
-            "fails": 12085,
+            "fails": 12097,
             "thresholds": {
                 "rate<0.01": false
             },
             "value": 0
         },
-        "http_req_waiting": {
-            "avg": 2.6949593628465096,
-            "min": 0.5016,
-            "med": 2.6495,
-            "max": 19.7859,
-            "p(90)": 4.2061,
-            "p(95)": 4.780459999999997
+        "http_req_tls_handshaking": {
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0
         },
-        "vus_max": {
-            "value": 100,
-            "min": 100,
-            "max": 100
+        "http_req_connecting": {
+            "med": 0,
+            "max": 1.0596,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.003780259568488056,
+            "min": 0
         },
-        "checks": {
-            "passes": 12084,
-            "fails": 0,
-            "thresholds": {
-                "rate>0.99": false
-            },
-            "value": 1
+        "http_req_sending": {
+            "p(95)": 0,
+            "avg": 0.002439348598826155,
+            "min": 0,
+            "med": 0,
+            "max": 1.5056,
+            "p(90)": 0
         },
-        "http_req_duration{endpoint:seatmap}": {
-            "max": 19.4348,
-            "p(90)": 3.8094,
-            "p(95)": 4.0656,
-            "avg": 3.0762673286991045,
-            "min": 1.0416,
-            "med": 3.0494,
+        "iteration_duration": {
+            "avg": 2011.038857010579,
+            "min": 2007.8438,
+            "med": 2010.9274,
+            "max": 2021.6396,
+            "p(90)": 2012.49116,
+            "p(95)": 2013.23844
+        },
+        "http_reqs": {
+            "count": 12097,
+            "rate": 119.31364161410639
+        },
+        "data_received": {
+            "count": 129911474,
+            "rate": 1281326.862064669
+        },
+        "iterations": {
+            "count": 3024,
+            "rate": 29.825944634294263
+        },
+        "http_req_duration{endpoint:showtimes}": {
+            "min": 0.5063,
+            "med": 2.3596000000000004,
+            "max": 6.4938,
+            "p(90)": 2.92566,
+            "p(95)": 3.113105,
+            "avg": 2.350761640211648,
             "thresholds": {
                 "p(95)<500": false
             }
         },
-        "http_req_tls_handshaking": {
+        "http_req_blocked": {
+            "avg": 0.0054129536248656695,
+            "min": 0,
+            "med": 0,
+            "max": 12.0024,
             "p(90)": 0,
-            "p(95)": 0,
-            "avg": 0,
-            "min": 0,
-            "med": 0,
-            "max": 0
-        },
-        "http_req_receiving": {
-            "avg": 0.27457500206868035,
-            "min": 0,
-            "med": 0,
-            "max": 2.0499,
-            "p(90)": 0.8726600000000001,
-            "p(95)": 0.9814599999999999
-        },
-        "http_req_sending": {
-            "p(95)": 0,
-            "avg": 0.002656880430285478,
-            "min": 0,
-            "med": 0,
-            "max": 1.5208,
-            "p(90)": 0
-        },
-        "data_sent": {
-            "count": 1180442,
-            "rate": 11628.58664153941
+            "p(95)": 0
         },
         "requests_by_instance": {
-            "count": 9063,
-            "rate": 89.28001607217608
+            "count": 9072,
+            "rate": 89.4778339028828
         },
         "group_duration": {
-            "avg": 4.199558457464431,
-            "min": 1.2024,
-            "med": 4.1635,
-            "max": 22.782,
-            "p(90)": 5.32818,
-            "p(95)": 5.73157
+            "avg": 3.3525434193121795,
+            "min": 0.5078,
+            "med": 3.2422500000000003,
+            "max": 13.3589,
+            "p(90)": 4.586740000000001,
+            "p(95)": 4.909729999999998
+        },
+        "data_sent": {
+            "count": 1181958,
+            "rate": 11657.742681237161
+        },
+        "http_req_receiving": {
+            "p(95)": 0.9738,
+            "avg": 0.25263501694635065,
+            "min": 0,
+            "med": 0,
+            "max": 1.9945,
+            "p(90)": 0.8697
         },
         "vus": {
             "value": 2,
             "min": 2,
             "max": 99
         },
-        "data_received": {
-            "count": 125985254,
-            "rate": 1241086.3402821566
+        "vus_max": {
+            "min": 100,
+            "max": 100,
+            "value": 100
         },
-        "http_reqs": {
-            "count": 12085,
-            "rate": 119.04987247404259
+        "http_req_duration": {
+            "min": 0,
+            "med": 2.43,
+            "max": 12.1046,
+            "p(90)": 3.2053,
+            "p(95)": 3.50502,
+            "avg": 2.362032669256848
         },
         "http_req_duration{endpoint:movies}": {
-            "p(95)": 3.5093,
-            "avg": 2.255334872558756,
-            "min": 0.5021,
-            "med": 2.1426499999999997,
-            "max": 20.7279,
-            "p(90)": 3.2561500000000003,
+            "p(90)": 3.0314200000000002,
+            "p(95)": 3.275444999999999,
+            "avg": 2.105772536375667,
+            "min": 0,
+            "med": 2.0370999999999997,
+            "max": 11.2705,
             "thresholds": {
                 "p(95)<300": false
             }
         },
-        "http_req_duration": {
-            "avg": 2.9721912453454804,
-            "min": 0.5021,
-            "med": 2.8947,
-            "max": 20.7279,
-            "p(90)": 4.4475,
-            "p(95)": 4.939619999999999
+        "http_req_duration{endpoint:seatmap}": {
+            "p(95)": 3.78658,
+            "avg": 2.885285152116406,
+            "min": 0.5308,
+            "med": 2.8575999999999997,
+            "max": 12.1046,
+            "p(90)": 3.56752,
+            "thresholds": {
+                "p(95)<500": false
+            }
         },
-        "iteration_duration": {
-            "avg": 2013.608761734527,
-            "min": 2008.7116,
-            "med": 2013.4904,
-            "max": 2034.6659,
-            "p(90)": 2015.3954,
-            "p(95)": 2016.1652
-        },
-        "http_req_blocked": {
-            "avg": 0.00585428216797683,
-            "min": 0,
-            "med": 0,
-            "max": 16.0218,
-            "p(90)": 0,
-            "p(95)": 0
+        "checks": {
+            "passes": 12096,
+            "fails": 0,
+            "thresholds": {
+                "rate>0.99": false
+            },
+            "value": 1
         },
         "http_req_duration{expected_response:true}": {
-            "med": 2.8947,
-            "max": 20.7279,
-            "p(90)": 4.4475,
-            "p(95)": 4.939619999999999,
-            "avg": 2.9721912453454804,
-            "min": 0.5021
-        },
-        "iterations": {
-            "count": 3021,
-            "rate": 29.760005357392025
-        },
-        "http_req_connecting": {
-            "med": 0,
-            "max": 1.1549,
-            "p(90)": 0,
-            "p(95)": 0,
-            "avg": 0.00417405875051717,
+            "med": 2.43,
+            "max": 12.1046,
+            "p(90)": 3.2053,
+            "p(95)": 3.50502,
+            "avg": 2.362032669256848,
             "min": 0
         }
     },
     "setup_data": {
-        "ids": [
-            16,
-            15,
-            14,
-            13,
-            12,
-            11,
-            10,
-            9
-        ],
         "slugs": [
             "yang-datang-dan-yang-pergi",
             "meja-tanpa-laci",
@@ -240,6 +170,76 @@
             "violent-night-2",
             "your-name-rilis-ulang-4k",
             "the-hunger-games-sunrise-on-the-reaping"
+        ],
+        "ids": [
+            16,
+            15,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9
         ]
+    },
+    "root_group": {
+        "checks": {},
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "katalog": {
+                "name": "katalog",
+                "path": "::katalog",
+                "id": "53c0af664df3d4a91b53eaa487cca07e",
+                "groups": {},
+                "checks": {
+                    "movies 200": {
+                        "path": "::katalog::movies 200",
+                        "id": "6a300f3a7965398919ebc16a05eaf2b7",
+                        "passes": 3024,
+                        "fails": 0,
+                        "name": "movies 200"
+                    },
+                    "movie detail 200": {
+                        "name": "movie detail 200",
+                        "path": "::katalog::movie detail 200",
+                        "id": "92ab60582f4ce3022e575787777ed379",
+                        "passes": 3024,
+                        "fails": 0
+                    }
+                }
+            },
+            "jadwal": {
+                "name": "jadwal",
+                "path": "::jadwal",
+                "id": "efa9628ffe87f29182c44a44dc557fe5",
+                "groups": {},
+                "checks": {
+                    "showtimes 200": {
+                        "name": "showtimes 200",
+                        "path": "::jadwal::showtimes 200",
+                        "id": "8ac2e470b372aa9c06fce3c42da58723",
+                        "passes": 3024,
+                        "fails": 0
+                    }
+                }
+            },
+            "peta kursi": {
+                "path": "::peta kursi",
+                "id": "c554c15e2642c3a1d75f11fc7afac9e1",
+                "groups": {},
+                "checks": {
+                    "seat map 200": {
+                        "name": "seat map 200",
+                        "path": "::peta kursi::seat map 200",
+                        "id": "bd606a019922aac8bfceab6776223caf",
+                        "passes": 3024,
+                        "fails": 0
+                    }
+                },
+                "name": "peta kursi"
+            }
+        }
     }
 }

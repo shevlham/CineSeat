@@ -267,7 +267,7 @@ export function CustomerLayout() {
           </nav>
         </div>
         <div className="mt-8 flex flex-col gap-2 text-xs sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} CineSeat · Proyek akademik, pembayaran disimulasikan.</p>
+          <p>© {new Date().getFullYear()} CineSeat</p>
           <SystemStatus />
         </div>
       </footer>

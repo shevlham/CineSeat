@@ -82,9 +82,12 @@ export default function AuditoriumScene({
           pointerEvents="none"
           zIndexRange={[20, 0]}
         >
-          <div className="whitespace-nowrap rounded bg-black/85 px-2 py-1 text-xs text-white shadow-lg ring-1 ring-white/10">
-            <span className="font-bold">{hovered.label}</span> · {hovered.category} · {formatRupiah(hovered.price)}
-            <span className="ml-1 text-mist-400">({STATUS_TEXT[hovered.status]})</span>
+          <div className="whitespace-nowrap rounded bg-black/85 px-2.5 py-1.5 text-xs text-white shadow-lg ring-1 ring-white/10">
+            <p>
+              <span className="font-bold">{hovered.label}</span> · {hovered.category}
+              <span className="ml-1 text-mist-400">({STATUS_TEXT[hovered.status]})</span>
+            </p>
+            <p className="text-base font-bold leading-tight text-gold-400">{formatRupiah(hovered.price)}</p>
           </div>
         </Html>
       )}

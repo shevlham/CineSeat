@@ -72,3 +72,9 @@ body {
     scroll-behavior: auto !important;
   }
 }
+
+/* Sembunyikan tombol "lihat password" bawaan Edge/IE; form memakai tombol mata sendiri. */
+input[type='password']::-ms-reveal,
+input[type='password']::-ms-clear {
+  display: none;
+}

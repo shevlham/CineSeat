@@ -121,7 +121,7 @@ Body create/update: field yang sama tanpa `id` dan `slug` (diturunkan otomatis),
 | GET | `/api/cities` | Publik — daftar kota unik yang memiliki bioskop aktif |
 
 ```json
-Cinema = { "id": 1, "name": "CineSeat Braga", "slug": "cineseat-braga", "address": "...",
+Cinema = { "id": 1, "name": "XXI Braga", "slug": "xxi-braga", "address": "...",
            "city": "Bandung", "description": "...", "imageUrl": "...", "isActive": true }
 ```
 

@@ -1,4 +1,5 @@
-//! Urusan HTTP lintas-modul: request id, tracing, CORS, batas ukuran body, timeout.
+//! Urusan HTTP lintas-modul: request id, tracing, CORS, batas ukuran body, timeout,
+//! dan larangan cache.
 //! Extractor auth (`AuthUser`, `AdminUser`, `MaybeUser`) ada di modul `auth`.
 
 pub mod auth;
@@ -14,6 +15,7 @@ use tower::ServiceBuilder;
 use tower_http::{
     cors::CorsLayer,
     request_id::{MakeRequestUuid, PropagateRequestIdLayer, SetRequestIdLayer},
+    set_header::SetResponseHeaderLayer,
     timeout::TimeoutLayer,
     trace::TraceLayer,
 };
@@ -56,6 +58,12 @@ where
             .layer(SetRequestIdLayer::new(REQUEST_ID, MakeRequestUuid))
             .layer(TraceLayer::new_for_http())
             .layer(PropagateRequestIdLayer::new(REQUEST_ID))
+            // Respons API bersifat dinamis (status kursi, hold, saldo) dan sebagian per-user:
+            // CDN/proxy di depan API (mis. rewrite Vercel) tidak boleh menyimpannya.
+            .layer(SetResponseHeaderLayer::if_not_present(
+                header::CACHE_CONTROL,
+                HeaderValue::from_static("no-store"),
+            ))
             // Merespons 408 jika request melewati batas waktu.
             .layer(TimeoutLayer::with_status_code(
                 StatusCode::REQUEST_TIMEOUT,

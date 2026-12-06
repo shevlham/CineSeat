@@ -104,11 +104,8 @@ pub async fn register(state: &AppState, req: RegisterRequest) -> AppResult<AuthR
     }
     v.finish()?;
 
-    // Hashing Argon2 sengaja lambat; jalankan di thread blocking agar tidak menahan runtime.
-    let password = req.password.clone();
-    let hash = tokio::task::spawn_blocking(move || password::hash_password(&password))
-        .await
-        .map_err(|e| AppError::Internal(e.into()))??;
+    // Hashing Argon2 sengaja lambat: thread blocking + batas paralel (hemat memori).
+    let hash = password::hash_password_async(req.password.clone()).await?;
 
     let id = users::insert_customer(&state.db, &email, &hash, &full_name, phone.as_deref())
         .await
@@ -144,10 +141,7 @@ pub async fn login(state: &AppState, req: LoginRequest) -> AppResult<AuthRespons
     let real_hash = user.as_ref().and_then(|u| u.password_hash.clone());
     let has_hash = real_hash.is_some();
     let hash = real_hash.unwrap_or_else(|| dummy_hash().to_owned());
-    let password = req.password;
-    let ok = tokio::task::spawn_blocking(move || password::verify_password(&password, &hash))
-        .await
-        .map_err(|e| AppError::Internal(e.into()))?;
+    let ok = password::verify_password_async(req.password, hash).await?;
 
     match user {
         Some(u) if ok && has_hash => auth_response(&state.config, u.into()),

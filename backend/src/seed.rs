@@ -137,8 +137,8 @@ struct CinemaSeed {
 
 const CINEMAS: [CinemaSeed; 3] = [
     CinemaSeed {
-        name: "CineSeat Braga",
-        slug: "cineseat-braga",
+        name: "XXI Braga",
+        slug: "xxi-braga",
         address: "Jl. Braga No. 10",
         city: "Bandung",
         description: "Bioskop di kawasan bersejarah Braga dengan dua studio stadion.",
@@ -148,8 +148,8 @@ const CINEMAS: [CinemaSeed; 3] = [
         ],
     },
     CinemaSeed {
-        name: "CineSeat Kuningan",
-        slug: "cineseat-kuningan",
+        name: "Cinépolis Kuningan",
+        slug: "cinepolis-kuningan",
         address: "Jl. H.R. Rasuna Said Kav. 5",
         city: "Jakarta",
         description: "Lokasi utama dengan studio Premiere berkursi VIP dan baris melengkung.",
@@ -160,8 +160,8 @@ const CINEMAS: [CinemaSeed; 3] = [
         ],
     },
     CinemaSeed {
-        name: "CineSeat Tunjungan",
-        slug: "cineseat-tunjungan",
+        name: "CGV Tunjungan",
+        slug: "cgv-tunjungan",
         address: "Jl. Tunjungan No. 21",
         city: "Surabaya",
         description: "Bioskop di pusat kota Surabaya, dekat kawasan kuliner Tunjungan.",

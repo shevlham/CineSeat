@@ -1,0 +1,111 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+  "contentVersion": "1.0.0.0",
+  "metadata": {
+    "description": "VM Scale Set API CineSeat (Uniform) di belakang Azure Load Balancer. Deploy lewat portal: Deploy a custom template -> Build your own template in the editor. Region mengikuti resource group."
+  },
+  "parameters": {
+    "customDataBase64": {
+      "type": "securestring",
+      "metadata": { "description": "Isi deploy/azure/cloud-init.b64.txt (cloud-init yang sudah di-base64, berisi secret)." }
+    },
+    "sshPublicKey": {
+      "type": "string",
+      "metadata": { "description": "Isi deploy/azure/vmss_key.pub. VM tidak di-SSH (port 22 tertutup), tapi Azure mewajibkan kunci." }
+    },
+    "vmSize": { "type": "string", "defaultValue": "Standard_B2ats_v2" },
+    "instanceCount": { "type": "int", "defaultValue": 2, "minValue": 1, "maxValue": 4 },
+    "vmssName": { "type": "string", "defaultValue": "cineseat-api" },
+    "vnetName": { "type": "string", "defaultValue": "vnet-indonesiacentral-1" },
+    "subnetName": { "type": "string", "defaultValue": "snet-indonesiacentral-1" },
+    "nsgName": { "type": "string", "defaultValue": "cineseat-app-nsg" },
+    "loadBalancerName": { "type": "string", "defaultValue": "cineseat-lb" },
+    "backendPoolName": { "type": "string", "defaultValue": "api-pool" }
+  },
+  "resources": [
+    {
+      "type": "Microsoft.Compute/virtualMachineScaleSets",
+      "apiVersion": "2024-07-01",
+      "name": "[parameters('vmssName')]",
+      "location": "[resourceGroup().location]",
+      "sku": {
+        "name": "[parameters('vmSize')]",
+        "tier": "Standard",
+        "capacity": "[parameters('instanceCount')]"
+      },
+      "properties": {
+        "orchestrationMode": "Uniform",
+        "overprovision": false,
+        "upgradePolicy": { "mode": "Automatic" },
+        "virtualMachineProfile": {
+          "storageProfile": {
+            "imageReference": {
+              "publisher": "Canonical",
+              "offer": "ubuntu-24_04-lts",
+              "sku": "server",
+              "version": "latest"
+            },
+            "osDisk": {
+              "createOption": "FromImage",
+              "caching": "ReadWrite",
+              "managedDisk": { "storageAccountType": "Standard_LRS" }
+            }
+          },
+          "osProfile": {
+            "computerNamePrefix": "cineseat",
+            "adminUsername": "azureuser",
+            "customData": "[parameters('customDataBase64')]",
+            "linuxConfiguration": {
+              "disablePasswordAuthentication": true,
+              "ssh": {
+                "publicKeys": [
+                  {
+                    "path": "/home/azureuser/.ssh/authorized_keys",
+                    "keyData": "[parameters('sshPublicKey')]"
+                  }
+                ]
+              }
+            }
+          },
+          "networkProfile": {
+            "networkInterfaceConfigurations": [
+              {
+                "name": "cineseat-nic",
+                "properties": {
+                  "primary": true,
+                  "networkSecurityGroup": {
+                    "id": "[resourceId('Microsoft.Network/networkSecurityGroups', parameters('nsgName'))]"
+                  },
+                  "ipConfigurations": [
+                    {
+                      "name": "ipconfig",
+                      "properties": {
+                        "subnet": {
+                          "id": "[resourceId('Microsoft.Network/virtualNetworks/subnets', parameters('vnetName'), parameters('subnetName'))]"
+                        },
+                        "loadBalancerBackendAddressPools": [
+                          {
+                            "id": "[resourceId('Microsoft.Network/loadBalancers/backendAddressPools', parameters('loadBalancerName'), parameters('backendPoolName'))]"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "diagnosticsProfile": {
+            "bootDiagnostics": { "enabled": true }
+          }
+        }
+      }
+    }
+  ],
+  "outputs": {
+    "vmssId": {
+      "type": "string",
+      "value": "[resourceId('Microsoft.Compute/virtualMachineScaleSets', parameters('vmssName'))]"
+    }
+  }
+}

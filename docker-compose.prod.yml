@@ -1,0 +1,55 @@
+# Override untuk server publik (mis. Azure VM). Dipakai BERSAMA docker-compose.yml:
+#   docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d
+# Isi .env dulu (salin dari .env.production.example). Panduan: docs/deploy-azure.md
+#
+# Bedanya dengan mode lokal:
+# - Semua secret & password WAJIB diisi (tidak ada default dev-only).
+# - MySQL dan nginx tidak membuka port ke internet; hanya Caddy (80/443) yang terbuka.
+# - Caddy mengurus sertifikat HTTPS Let's Encrypt otomatis untuk ${DOMAIN}.
+
+services:
+  mysql:
+    ports: !reset []
+    environment:
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?isi MYSQL_PASSWORD di .env}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?isi MYSQL_ROOT_PASSWORD di .env}
+    restart: unless-stopped
+
+  seed:
+    environment:
+      SEED_ADMIN_EMAIL: ${SEED_ADMIN_EMAIL:?isi SEED_ADMIN_EMAIL di .env}
+      SEED_ADMIN_PASSWORD: ${SEED_ADMIN_PASSWORD:?isi SEED_ADMIN_PASSWORD di .env}
+      SEED_CUSTOMER_EMAIL: ${SEED_CUSTOMER_EMAIL:?isi SEED_CUSTOMER_EMAIL di .env}
+      SEED_CUSTOMER_PASSWORD: ${SEED_CUSTOMER_PASSWORD:?isi SEED_CUSTOMER_PASSWORD di .env}
+
+  api:
+    environment:
+      JWT_SECRET: ${JWT_SECRET:?isi JWT_SECRET di .env (min 32 karakter)}
+      QR_SECRET: ${QR_SECRET:?isi QR_SECRET di .env (min 32 karakter)}
+      CORS_ORIGINS: https://${DOMAIN:?isi DOMAIN di .env}
+      RUST_LOG: info,tower_http=warn,sqlx=warn
+    restart: unless-stopped
+
+  web:
+    ports: !reset []
+    restart: unless-stopped
+
+  # Satu-satunya pintu dari internet: HTTPS otomatis, lalu diteruskan ke nginx (web).
+  caddy:
+    image: caddy:2-alpine
+    environment:
+      DOMAIN: ${DOMAIN:?isi DOMAIN di .env}
+    volumes:
+      - ./deploy/caddy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    ports:
+      - "80:80"
+      - "443:443"
+    depends_on:
+      - web
+    restart: unless-stopped
+
+volumes:
+  caddy-data:
+  caddy-config:

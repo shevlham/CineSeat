@@ -132,10 +132,10 @@ export function SeatExplorer3D({
 
         {focused && (
           <div className="pointer-events-none absolute left-3 top-3 rounded-md bg-black/80 px-3 py-2 text-xs text-mist-300 ring-1 ring-white/10 backdrop-blur">
-            <p className="text-sm font-bold text-white">Kursi {focused.label}</p>
-            <p>
-              {CATEGORY_LABEL[focused.category]} · {formatRupiah(focused.price)}
+            <p className="text-sm font-bold text-white">
+              Kursi {focused.label} <span className="font-normal text-mist-400">· {CATEGORY_LABEL[focused.category]}</span>
             </p>
+            <p className="mt-0.5 text-xl font-bold leading-tight text-gold-400">{formatRupiah(focused.price)}</p>
           </div>
         )}
 

@@ -24,7 +24,8 @@ export function ShowtimePage() {
   const selectedIds = useSelectedSeats(id);
   const [notice, setNotice] = useState<string | null>(null);
   // Tampilan 3D dan denah 2D membaca store pilihan yang sama, jadi selalu sinkron.
-  const [view, setView] = useState<'3d' | '2d'>(() => (supportsWebGL() ? '3d' : '2d'));
+  // Default denah 2D (cepat & jelas untuk memilih); 3D bisa dibuka dari tab atau thumbnail Seat View.
+  const [view, setView] = useState<'3d' | '2d'>('2d');
   const [webgl] = useState(supportsWebGL);
   const [cameraView, setCameraView] = useState<CameraView>('full');
   const [selectMode, setSelectMode] = useState(true);
@@ -167,8 +168,8 @@ export function ShowtimePage() {
           <div className="mb-4 inline-flex rounded-md bg-black/40 p-1 text-sm" role="tablist" aria-label="Tampilan kursi">
             {(
               [
-                ['3d', 'Auditorium 3D'],
                 ['2d', 'Denah 2D'],
+                ['3d', 'Auditorium 3D'],
               ] as const
             ).map(([value, label]) => (
               <button
@@ -234,11 +235,11 @@ export function ShowtimePage() {
 
         <aside className="h-fit rounded-lg border border-white/10 bg-ink-850 p-5 lg:sticky lg:top-24" aria-label="Ringkasan pesanan">
           <h2 className="text-lg font-bold text-mist-200">Ringkasan</h2>
-          <dl className="mt-4 space-y-1 text-sm">
+          <dl className="mt-4 space-y-1.5">
             {categories.map((cat) => (
-              <div key={cat} className="flex justify-between text-mist-400">
-                <dt>{CATEGORY_LABEL[cat]}</dt>
-                <dd>{formatRupiah(s.categoryPrices[cat])}</dd>
+              <div key={cat} className="flex items-baseline justify-between">
+                <dt className="text-sm text-mist-400">{CATEGORY_LABEL[cat]}</dt>
+                <dd className="text-lg font-bold text-gold-400">{formatRupiah(s.categoryPrices[cat])}</dd>
               </div>
             ))}
           </dl>

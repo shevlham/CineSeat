@@ -404,7 +404,7 @@ dalam satu transaksi. Seed menolak berjalan jika tabel `users` sudah berisi data
 | Pengguna | 1 admin + 1 customer demo (email/password dari `SEED_*` di `backend/.env`) |
 | Genre | 11 genre berbahasa Indonesia |
 | Film | 8 film fiktif: 6 `NOW_SHOWING`, 2 `COMING_SOON`; tanggal rilis relatif terhadap hari ini |
-| Bioskop | CineSeat Braga (Bandung), CineSeat Kuningan (Jakarta), CineSeat Tunjungan (Surabaya) |
+| Bioskop | XXI Braga (Bandung), Cinépolis Kuningan (Jakarta), CGV Tunjungan (Surabaya) |
 | Auditorium | 7 auditorium dari 3 template layout (lihat tabel di bawah) |
 | Kursi | 828 kursi, semuanya hasil generator dengan koordinat 3D |
 | Jadwal tayang | 4 slot per hari per auditorium (11:00, 14:00, 17:00, 20:00 WIB) selama 7 hari (`--days N` untuk mengubah); slot yang sudah lewat dilewati |

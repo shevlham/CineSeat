@@ -1,6 +1,7 @@
 import { useState, type FormEvent, type ReactNode } from 'react';
 import { Link, Navigate, useNavigate, useSearchParams } from 'react-router';
 import { Logo } from '@/app/CustomerLayout';
+import { EyeIcon, EyeOffIcon } from '@/components/icons';
 import { buttonStyles } from '@/components/ui';
 import { GoogleSignIn } from '@/features/auth/GoogleSignIn';
 import { useAuth } from '@/features/auth/useAuth';
@@ -127,26 +128,42 @@ function Field({
   required?: boolean;
 }) {
   const id = `f-${name}`;
+  const isPassword = type === 'password';
+  const [reveal, setReveal] = useState(false);
   return (
     <div>
       <label htmlFor={id} className="sr-only">
         {FIELD_LABEL[name]}
       </label>
-      <input
-        id={id}
-        name={name}
-        type={type}
-        value={value}
-        onChange={(e) => onChange(e.target.value)}
-        placeholder={`${FIELD_LABEL[name]}${required ? '' : ' (opsional)'}`}
-        autoComplete={autoComplete}
-        required={required}
-        aria-invalid={Boolean(error)}
-        aria-describedby={error ? `${id}-err` : undefined}
-        className={`w-full rounded border bg-ink-700/70 px-4 py-3.5 text-white placeholder:text-mist-500 focus:bg-ink-600/70 focus:outline-none ${
-          error ? 'border-brand-500' : 'border-transparent focus:border-mist-400'
-        }`}
-      />
+      <div className="relative">
+        <input
+          id={id}
+          name={name}
+          type={isPassword && reveal ? 'text' : type}
+          value={value}
+          onChange={(e) => onChange(e.target.value)}
+          placeholder={`${FIELD_LABEL[name]}${required ? '' : ' (opsional)'}`}
+          autoComplete={autoComplete}
+          required={required}
+          aria-invalid={Boolean(error)}
+          aria-describedby={error ? `${id}-err` : undefined}
+          className={`w-full rounded border bg-ink-700/70 px-4 py-3.5 text-white placeholder:text-mist-500 focus:bg-ink-600/70 focus:outline-none ${
+            isPassword ? 'pr-12' : ''
+          } ${error ? 'border-brand-500' : 'border-transparent focus:border-mist-400'}`}
+        />
+        {isPassword && (
+          <button
+            type="button"
+            onClick={() => setReveal((v) => !v)}
+            aria-label={reveal ? 'Sembunyikan password' : 'Tampilkan password'}
+            aria-pressed={reveal}
+            aria-controls={id}
+            className="absolute inset-y-0 right-0 flex w-12 items-center justify-center text-mist-400 transition hover:text-white focus-visible:text-white focus-visible:outline-none"
+          >
+            {reveal ? <EyeOffIcon size={20} /> : <EyeIcon size={20} />}
+          </button>
+        )}
+      </div>
       {error && (
         <p id={`${id}-err`} className="mt-1 text-xs text-brand-400">
           {error}

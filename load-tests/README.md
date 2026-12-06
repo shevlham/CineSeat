@@ -9,12 +9,14 @@ belakang load balancer nginx** (lihat `docker-compose.yml`).
 | `seat-contention.js` | 60 pengguna berebut 6 kursi yang sama pada detik yang sama lewat 2 instance → **tidak ada kursi yang terjual dua kali**, sisanya mendapat `409 SEAT_UNAVAILABLE`, tidak ada 500/timeout. |
 | `hold-expiry.js` | Hold yang tidak dibayar kedaluwarsa, kursinya bisa dipesan orang lain (lewat instance mana pun), dan membayar hold kedaluwarsa ditolak `410`. |
 | `multi-instance.js` | Request tersebar ke ≥ 2 instance; booking yang dibuat di satu instance terbaca & bisa dibatalkan lewat instance lain. |
+| `stress.js` | Laju request dinaikkan bertahap (default `PEAK=1500`/detik) untuk mencari batas kapasitas dan bottleneck. |
 | `verify-consistency.sql` | Pemeriksaan integritas data di MySQL setelah test (semua baris pelanggaran harus 0). |
 
 ## Menjalankan
 
-Prasyarat: Docker Desktop, k6 (`winget install --id GrafanaLabs.k6 --exact`), dan database
-yang sudah di-seed (`cargo run --bin seed -- --reset` dari folder `backend/`).
+Prasyarat: Docker Desktop dan k6 (`winget install --id GrafanaLabs.k6 --exact`). Data seed
+diisi otomatis oleh `docker compose`; untuk mulai dari data bersih jalankan
+`docker compose run --rm seed seed --reset`.
 
 Dari folder root `CineSeat/`, jalankan stack dengan hold 20 detik agar test kedaluwarsa cepat:
 

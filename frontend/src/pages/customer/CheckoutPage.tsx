@@ -11,9 +11,9 @@ import { bookingApi } from '@/services/endpoints';
 import type { PaymentMethod } from '@/types/api';
 
 const METHODS: { value: PaymentMethod; label: string; hint: string }[] = [
-  { value: 'SIM_EWALLET', label: 'E-Wallet (simulasi)', hint: 'Seolah membayar lewat dompet digital.' },
-  { value: 'SIM_VA', label: 'Virtual Account (simulasi)', hint: 'Seolah transfer ke nomor VA.' },
-  { value: 'SIM_CARD', label: 'Kartu Debit/Kredit (simulasi)', hint: 'Tidak ada data kartu yang diminta.' },
+  { value: 'SIM_EWALLET', label: 'E-Wallet', hint: 'GoPay, OVO, DANA, ShopeePay.' },
+  { value: 'SIM_VA', label: 'Virtual Account', hint: 'Transfer bank melalui nomor virtual account.' },
+  { value: 'SIM_CARD', label: 'Kartu Debit/Kredit', hint: 'Visa, Mastercard, JCB.' },
 ];
 
 const CATEGORY_LABEL: Record<string, string> = { REGULAR: 'Reguler', PREMIUM: 'Premium', VIP: 'VIP' };
@@ -33,14 +33,13 @@ function newKey(): string {
     : `${Date.now()}-${Math.random().toString(36).slice(2)}`;
 }
 
-/** Halaman pembayaran SIMULASI untuk booking yang sedang di-hold. */
+/** Halaman pembayaran untuk booking yang sedang di-hold. */
 export function CheckoutPage() {
   const id = Number(useParams().id);
   const { status: authStatus } = useAuth();
   const navigate = useNavigate();
   const queryClient = useQueryClient();
   const [method, setMethod] = useState<PaymentMethod>('SIM_EWALLET');
-  const [decline, setDecline] = useState(false);
   const [error, setError] = useState<string | null>(null);
   // Satu kunci idempotensi per percobaan bayar: klik ganda/retry jaringan tidak menagih dua kali.
   const idempotencyKey = useRef(newKey());
@@ -53,7 +52,7 @@ export function CheckoutPage() {
   const secondsLeft = useCountdown(booking.data?.expiresAt);
 
   const pay = useMutation({
-    mutationFn: () => bookingApi.pay(id, method, decline ? 'DECLINED' : 'SUCCESS', idempotencyKey.current),
+    mutationFn: () => bookingApi.pay(id, method, 'SUCCESS', idempotencyKey.current),
     onSuccess: (res) => {
       queryClient.setQueryData(['booking', id], res.booking);
       void queryClient.invalidateQueries({ queryKey: ['my-bookings'] });
@@ -62,7 +61,7 @@ export function CheckoutPage() {
     onError: (err) => {
       idempotencyKey.current = newKey();
       if (err instanceof ApiError && err.code === 'PAYMENT_FAILED') {
-        setError('Pembayaran simulasi ditolak. Kursimu tetap ditahan sampai waktu habis — coba lagi.');
+        setError('Pembayaran ditolak. Kursimu tetap ditahan sampai waktu habis — coba lagi.');
       } else if (err instanceof ApiError && err.code === 'HOLD_EXPIRED') {
         void booking.refetch();
       } else {
@@ -178,14 +177,6 @@ export function CheckoutPage() {
                 </label>
               ))}
             </div>
-            <label className="mt-4 flex items-center gap-2 text-sm text-mist-400">
-              <input type="checkbox" checked={decline} onChange={(e) => setDecline(e.target.checked)} className="accent-brand-500" />
-              Simulasikan pembayaran ditolak (untuk pengujian)
-            </label>
-            <p className="mt-3 text-xs text-mist-500">
-              Ini pembayaran simulasi untuk proyek akademik: tidak ada uang yang ditarik dan tidak ada data
-              kartu yang diminta.
-            </p>
           </fieldset>
         </section>
 

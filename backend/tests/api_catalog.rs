@@ -203,7 +203,7 @@ async fn cinemas_cities_and_auditoriums() {
 
     let (_, body) = app.get("/api/cinemas?city=Jakarta", None).await;
     let cinema = &body["data"][0];
-    assert_eq!(cinema["name"], "CineSeat Kuningan");
+    assert_eq!(cinema["name"], "Cinépolis Kuningan");
     assert_eq!(cinema["auditoriumCount"], 3);
     let cinema_id = cinema["id"].as_u64().unwrap();
 

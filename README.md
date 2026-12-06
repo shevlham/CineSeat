@@ -30,6 +30,8 @@ pratinjau sudut pandang dari kursi mana pun sebelum memesan.
 - [docs/architecture.md](docs/architecture.md) — arsitektur, booking engine, generator 3D, risiko
 - [docs/database.md](docs/database.md) — ERD dan spesifikasi tabel
 - [docs/api-specification.md](docs/api-specification.md) — kontrak REST API
+- [docs/deploy-azure-vmss.md](docs/deploy-azure-vmss.md) — **deploy cloud**: Vercel + Azure Load Balancer + VM Scale Set (auto-scaling) + Azure Database for MySQL
+- [docs/deploy-azure.md](docs/deploy-azure.md) — deploy sederhana: 1 Azure VM + Docker Compose + HTTPS
 
 ## Struktur repositori
 
@@ -53,9 +55,12 @@ CineSeat/
       hooks/ types/ components/
     Dockerfile        image `cineseat/web` (hasil build frontend + nginx)
   deploy/nginx/       konfigurasi nginx (web statis + load balancer /api)
+  deploy/caddy/       konfigurasi HTTPS untuk server publik
+  deploy/azure/       cloud-init untuk VM Scale Set Azure
   load-tests/         skrip k6 (Fase 10)
   docs/
   docker-compose.yml
+  docker-compose.prod.yml   override untuk server publik (secret wajib, HTTPS via Caddy)
   .env.example        contoh konfigurasi untuk docker compose (opsional)
 ```
 
@@ -491,7 +496,7 @@ halaman **Daftar** juga bisa.
 |---|---|---|
 | Genre | 11 | Aksi, Petualangan, Animasi, Komedi, Kriminal, Drama, Keluarga, Horor, Romantis, Fiksi Ilmiah, Thriller |
 | Film | 13 | Film yang tayang/akan tayang Desember 2026, lengkap dengan poster asli (lihat di bawah) |
-| Bioskop | 3 | CineSeat Braga (Bandung), CineSeat Kuningan (Jakarta), CineSeat Tunjungan (Surabaya) |
+| Bioskop | 3 | XXI Braga (Bandung), Cinépolis Kuningan (Jakarta), CGV Tunjungan (Surabaya) |
 | Studio | 7 | Termasuk studio stadion, baris melengkung, dan kursi VIP/couple |
 | Kursi 3D | 828 | Koordinat dibangkitkan oleh generator layout |
 | Jadwal tayang | 7 hari ke depan | 4 slot per hari (10.00, 13.30, 17.00, 20.30 WIB); film hanya dijadwalkan mulai tanggal rilisnya |
@@ -603,7 +608,8 @@ npm test
 ```
 
 Load test k6 (Fase 10) ada di [load-tests/](load-tests/README.md). Jalankan terhadap stack
-opsi A (`http://localhost:8080/api`).
+opsi A (`http://localhost:8080/api`). Hasil pengukuran terakhir (tidak ada double booking,
+1500 req/detik dengan p95 5 ms di satu laptop) ada di [load-tests/RESULTS.md](load-tests/RESULTS.md).
 
 ---
 
@@ -717,4 +723,4 @@ Buka <http://localhost:8080> (opsi A) atau <http://localhost:5173> (opsi B), lal
 | 7 | Pemilihan kursi 3D + kamera POV | ✅ selesai |
 | 8 | Booking engine + simulasi pembayaran + tiket | ✅ selesai |
 | 9 | Dashboard admin | ✅ selesai |
-| 10 | Pengujian (termasuk k6) dan optimasi | ⏳ |
+| 10 | Pengujian (termasuk k6) dan optimasi — hasil di [load-tests/RESULTS.md](load-tests/RESULTS.md) | ✅ selesai |

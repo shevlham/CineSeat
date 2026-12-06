@@ -1,0 +1,245 @@
+{
+    "metrics": {
+        "http_req_blocked": {
+            "avg": 0.10548709732840818,
+            "min": 0,
+            "med": 0,
+            "max": 115.8904,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "http_req_connecting": {
+            "p(95)": 0,
+            "avg": 0.10414878446868821,
+            "min": 0,
+            "med": 0,
+            "max": 115.8904,
+            "p(90)": 0
+        },
+        "data_received": {
+            "count": 127544673,
+            "rate": 1250125.7480058304
+        },
+        "vus": {
+            "max": 99,
+            "value": 1,
+            "min": 1
+        },
+        "iterations": {
+            "count": 2910,
+            "rate": 28.52228823932903
+        },
+        "http_req_duration": {
+            "max": 920.1383,
+            "p(90)": 26.9483,
+            "p(95)": 37.2018,
+            "avg": 21.75424910231079,
+            "min": 8.4404,
+            "med": 15.311
+        },
+        "http_req_sending": {
+            "med": 0,
+            "max": 1.5429,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.0018905076883429257,
+            "min": 0
+        },
+        "iteration_duration": {
+            "p(90)": 2108.96772,
+            "p(95)": 2161.23567,
+            "avg": 2088.878652817868,
+            "min": 2049.2868,
+            "med": 2070.95885,
+            "max": 3111.7966
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 11641,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "http_reqs": {
+            "count": 11641,
+            "rate": 114.09895443093787
+        },
+        "http_req_tls_handshaking": {
+            "p(95)": 0,
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0
+        },
+        "requests_by_instance": {
+            "count": 8730,
+            "rate": 85.56686471798709
+        },
+        "http_req_duration{endpoint:showtimes}": {
+            "avg": 21.236130000000003,
+            "min": 9.9698,
+            "med": 16.2191,
+            "max": 411.7058,
+            "p(90)": 25.94444,
+            "p(95)": 37.38867499999996,
+            "thresholds": {
+                "p(95)<500": false
+            }
+        },
+        "http_req_receiving": {
+            "max": 790.8345,
+            "p(90)": 9.7734,
+            "p(95)": 11.177,
+            "avg": 4.1833865303668105,
+            "min": 0,
+            "med": 0.5441
+        },
+        "http_req_duration{endpoint:seatmap}": {
+            "avg": 31.115260721649545,
+            "min": 11.5202,
+            "med": 23.434350000000002,
+            "max": 920.1383,
+            "p(90)": 33.5255,
+            "p(95)": 51.041864999999824,
+            "thresholds": {
+                "p(95)<500": false
+            }
+        },
+        "vus_max": {
+            "min": 100,
+            "max": 100,
+            "value": 100
+        },
+        "checks": {
+            "fails": 0,
+            "passes": 11640,
+            "thresholds": {
+                "rate>0.99": false
+            },
+            "value": 1
+        },
+        "http_req_waiting": {
+            "p(95)": 30.8177,
+            "avg": 17.56897206425559,
+            "min": 8.4404,
+            "med": 13.5901,
+            "max": 566.302,
+            "p(90)": 20.1864
+        },
+        "http_req_duration{expected_response:true}": {
+            "avg": 21.75424910231079,
+            "min": 8.4404,
+            "med": 15.311,
+            "max": 920.1383,
+            "p(90)": 26.9483,
+            "p(95)": 37.2018
+        },
+        "http_req_duration{endpoint:movies}": {
+            "max": 605.6869,
+            "p(90)": 19.974239999999998,
+            "p(95)": 28.327710000000014,
+            "avg": 17.33354048109971,
+            "min": 8.4404,
+            "med": 13.8104,
+            "thresholds": {
+                "p(95)<300": false
+            }
+        },
+        "data_sent": {
+            "count": 1586929,
+            "rate": 15554.242733110026
+        },
+        "group_duration": {
+            "avg": 29.29669640320725,
+            "min": 9.9698,
+            "med": 24.419649999999997,
+            "max": 920.6425,
+            "p(90)": 35.45919,
+            "p(95)": 50.40506499999994
+        }
+    },
+    "setup_data": {
+        "ids": [
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+        ],
+        "slugs": [
+            "yang-datang-dan-yang-pergi",
+            "meja-tanpa-laci",
+            "hajatan-setan",
+            "3726-mdpl",
+            "ratu-petaka",
+            "violent-night-2",
+            "your-name-rilis-ulang-4k",
+            "the-hunger-games-sunrise-on-the-reaping"
+        ]
+    },
+    "root_group": {
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "katalog": {
+                "name": "katalog",
+                "path": "::katalog",
+                "id": "53c0af664df3d4a91b53eaa487cca07e",
+                "groups": {},
+                "checks": {
+                    "movies 200": {
+                        "name": "movies 200",
+                        "path": "::katalog::movies 200",
+                        "id": "6a300f3a7965398919ebc16a05eaf2b7",
+                        "passes": 2910,
+                        "fails": 0
+                    },
+                    "movie detail 200": {
+                        "fails": 0,
+                        "name": "movie detail 200",
+                        "path": "::katalog::movie detail 200",
+                        "id": "92ab60582f4ce3022e575787777ed379",
+                        "passes": 2910
+                    }
+                }
+            },
+            "jadwal": {
+                "groups": {},
+                "checks": {
+                    "showtimes 200": {
+                        "id": "8ac2e470b372aa9c06fce3c42da58723",
+                        "passes": 2910,
+                        "fails": 0,
+                        "name": "showtimes 200",
+                        "path": "::jadwal::showtimes 200"
+                    }
+                },
+                "name": "jadwal",
+                "path": "::jadwal",
+                "id": "efa9628ffe87f29182c44a44dc557fe5"
+            },
+            "peta kursi": {
+                "checks": {
+                    "seat map 200": {
+                        "name": "seat map 200",
+                        "path": "::peta kursi::seat map 200",
+                        "id": "bd606a019922aac8bfceab6776223caf",
+                        "passes": 2910,
+                        "fails": 0
+                    }
+                },
+                "name": "peta kursi",
+                "path": "::peta kursi",
+                "id": "c554c15e2642c3a1d75f11fc7afac9e1",
+                "groups": {}
+            }
+        },
+        "checks": {},
+        "name": "",
+        "path": ""
+    }
+}

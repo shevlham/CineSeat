@@ -97,7 +97,9 @@ impl AppError {
 impl IntoResponse for AppError {
     fn into_response(self) -> Response {
         let (status, code, message, details) = self.parts();
-        if status.is_server_error() {
+        // Hanya kegagalan tak terduga yang dicatat; 503 SERVER_BUSY (load shedding) adalah
+        // kondisi normal saat lonjakan dan tidak boleh membanjiri log.
+        if matches!(self, Self::Database(_) | Self::Internal(_)) {
             tracing::error!(error = ?self, "request failed");
         }
         let mut body = json!({ "error": { "code": code, "message": message } });

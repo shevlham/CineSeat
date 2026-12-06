@@ -1,7 +1,7 @@
 //! Aturan bisnis jadwal tayang: daftar/filter, pembuatan tanpa bentrok, pembatalan,
 //! dan peta kursi per jadwal (status selalu diturunkan dari booking, tidak disimpan).
 
-use chrono::{Duration, Utc};
+use chrono::{DateTime, Duration, NaiveDateTime, SubsecRound, Utc};
 use rust_decimal::{prelude::ToPrimitive, Decimal};
 
 use crate::{
@@ -136,6 +136,13 @@ async fn movie_duration(conn: &mut sqlx::MySqlConnection, movie_id: u64) -> AppR
     }
 }
 
+/// Kolom `starts_at`/`ends_at` bertipe DATETIME(3): samakan presisi input dengan yang
+/// disimpan. Tanpa ini, waktu yang sama dengan nanodetik berbeda dianggap jadwal berubah
+/// dan cek bentrok memakai jam selesai yang tidak sama dengan yang tersimpan.
+fn db_precision(at: DateTime<Utc>) -> NaiveDateTime {
+    at.naive_utc().trunc_subsecs(3)
+}
+
 fn overlap_error(other: u64) -> AppError {
     AppError::Conflict(
         "SHOWTIME_OVERLAP",
@@ -168,7 +175,7 @@ pub async fn create(state: &AppState, input: ShowtimeCreate) -> AppResult<Showti
         }
     };
     let duration = movie_duration(&mut tx, input.movie_id).await?;
-    let starts_at = input.starts_at.naive_utc();
+    let starts_at = db_precision(input.starts_at);
     let ends_at = showtime_end(starts_at, duration);
     if let Some(other) =
         repo::find_overlap(&mut tx, auditorium.id, starts_at, ends_at, None).await?
@@ -201,7 +208,7 @@ pub async fn update(state: &AppState, id: u64, input: ShowtimeUpdate) -> AppResu
     }
     auditoriums::lock(&mut tx, current.auditorium_id).await?;
 
-    let new_start = input.starts_at.naive_utc();
+    let new_start = db_precision(input.starts_at);
     let changes_schedule = input.movie_id != current.movie_id || new_start != current.starts_at;
     if changes_schedule {
         if repo::has_booked_seats(&mut tx, id).await? {
